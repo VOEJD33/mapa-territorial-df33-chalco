@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa Territorial | Distrito Federal 33</title>
+
+  <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f1f4f8;
+      color: #243247;
+    }
+
+    header {
+      background: #17365d;
+      color: white;
+      padding: 20px 25px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 23px;
+    }
+
+    header p {
+      margin: 7px 0 0;
+      font-size: 13px;
+      color: #d5e2f1;
+    }
+
+    .toolbar {
+      display: flex;
+      gap: 10px;
+      padding: 15px;
+      background: white;
+      flex-wrap: wrap;
+      border-bottom: 1px solid #ddd;
+    }
+
+    input, button {
+      padding: 11px 13px;
+      border: 1px solid #ccd3dd;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    input {
+      flex: 1;
+      min-width: 180px;
+    }
+
+    button {
+      background: #24558a;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #17365d;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 300px 1fr;
+      min-height: 75vh;
+    }
+
+    aside {
+      background: white;
+      padding: 20px;
+      border-right: 1px solid #ddd;
+    }
+
+    aside h3 {
+      margin-top: 0;
+      color: #17365d;
+    }
+
+    .info {
+      background: #f1f4f8;
+      padding: 14px;
+      border-radius: 7px;
+      margin-top: 15px;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    #map {
+      width: 100%;
+      height: 75vh;
+      min-height: 450px;
+    }
+
+    footer {
+      padding: 13px;
+      text-align: center;
+      font-size: 12px;
+      color: #667085;
+    }
+
+    @media(max-width: 700px) {
+      .content {
+        grid-template-columns: 1fr;
+      }
+
+      aside {
+        border-right: none;
+      }
+
+      #map {
+        height: 65vh;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>MAPA TERRITORIAL</h1>
+    <p>Distrito Electoral Federal 33 · Chalco, Estado de México</p>
+  </header>
+
+  <div class="toolbar">
+    <input
+      id="sectionSearch"
+      type="number"
+      placeholder="Buscar número de sección...">
+
+    <button onclick="searchSection()">Buscar sección</button>
+    <button onclick="resetMap()">Vista general</button>
+  </div>
+
+  <div class="content">
+
+    <aside>
+      <h3>Información territorial</h3>
+
+      <p><strong>Distrito:</strong> Federal 33</p>
+      <p><strong>Cabecera:</strong> Chalco</p>
+      <p><strong>Entidad:</strong> Estado de México</p>
+
+      <div class="info" id="details">
+        <strong>Consulta territorial</strong>
+        <p>Selecciona un punto del mapa para consultar sus coordenadas.</p>
+        <p>La cartografía oficial de las secciones se incorporará en la siguiente etapa.</p>
+      </div>
+    </aside>
+
+    <div id="map"></div>
+
+  </div>
+
+  <footer>
+    Mapa Territorial · Distrito Electoral Federal 33 · Proyecto de consulta
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <script>
+    const map = L.map('map').setView([19.261, -98.897], 12);
+
+    L.tileLayer(
+      'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',
+      {
+        attribution: '&copy; OpenStreetMap contributors',
+        maxZoom: 19
+      }
+    ).addTo(map);
+
+    let marker = null;
+
+    map.on('click', function(e) {
+      const lat = e.latlng.lat.toFixed(6);
+      const lng = e.latlng.lng.toFixed(6);
+
+      if (marker) {
+        map.removeLayer(marker);
+      }
+
+      marker = L.marker(e.latlng).addTo(map);
+
+      marker.bindPopup('Ubicación seleccionada').openPopup();
+
+      document.getElementById('details').innerHTML =
+        '<strong>Ubicación seleccionada</strong>' +
+        '<p>Latitud: ' + lat + '</p>' +
+        '<p>Longitud: ' + lng + '</p>';
+    });
+
+    function searchSection() {
+      const section = document.getElementById('sectionSearch').value;
+
+      if (!section) {
+        alert('Escribe un número de sección.');
+        return;
+      }
+
+      alert(
+        'La sección ' + section +
+        ' estará disponible cuando incorporemos la cartografía oficial.'
+      );
+    }
+
+    function resetMap() {
+      map.setView([19.261, -98.897], 12);
+
+      if (marker) {
+        map.removeLayer(marker);
+        marker = null;
+      }
+
+      document.getElementById('details').innerHTML =
+        '<strong>Consulta territorial</strong>' +
+        '<p>Selecciona un punto del mapa.</p>';
+    }
+  </script>
+
+</body>
+</html>
