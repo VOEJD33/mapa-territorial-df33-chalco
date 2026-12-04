@@ -1,0 +1,2623 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90156396903683,
+          19.28398943960349
+        ]
+      },
+      "properties": {
+        "id": "99fbf5e5-6ee0-5f77-866e-14d104f2fd1d",
+        "seccion": 7428,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "dtto_33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.85882488319363,
+          19.24542419189824
+        ]
+      },
+      "properties": {
+        "id": "75e1e079-5567-5567-9bb1-990ef83aabcd",
+        "seccion": 7436,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "dtto_33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.8575328020431,
+          19.24448097726698
+        ]
+      },
+      "properties": {
+        "id": "11a8f1db-8de1-58c5-8974-96eda00060fc",
+        "seccion": 7439,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "dtto_33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.85839854744899,
+          19.24270753368753
+        ]
+      },
+      "properties": {
+        "id": "4655bcec-3eaf-573f-ae3e-145398788d58",
+        "seccion": 7440,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "dtto_33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.91008639311711,
+          19.24374150491781
+        ]
+      },
+      "properties": {
+        "id": "a915a318-d0c3-5828-832e-6e4c1a51493f",
+        "seccion": 7435,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "dtto_33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90277848592399,
+          19.28359967886148
+        ]
+      },
+      "properties": {
+        "id": "2df56cae-2658-515f-a50e-87a5e9e4f05c",
+        "seccion": 7427,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "dtto_33"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.91429399999998,
+          19.287419
+        ]
+      },
+      "properties": {
+        "id": "bdade004-3e3b-585f-9c60-48e71bc57752",
+        "seccion": 938,
+        "ubicacion": "ESCUELA JARDÍN DE NIÑOS DONATO GUERRA · CALLE NORTE 16, SIN NÚMERO, COLONIA UNIÓN DE GUADALUPE, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56606, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA JARDÍN DE NIÑOS DONATO GUERRA · CALLE NORTE 16, SIN NÚMERO, COLONIA UNIÓN DE GUADALUPE, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56606, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE ORIENTE 29 Y CALLE ORIENTE 31",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.91098,
+          19.285791
+        ]
+      },
+      "properties": {
+        "id": "33e5ab49-57b8-55cf-b2ed-5c8fb93f8f1f",
+        "seccion": 966,
+        "ubicacion": "ESCUELA TELESECUNDARIA OFICIAL NÚMERO 0286 SOR JUANA INÉS DE LA CRUZ · AVENIDA PASCUAL ORTIZ RUBIO, SIN NÚMERO, COLONIA UNIÓN DE GUADALUPE, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56606, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA TELESECUNDARIA OFICIAL NÚMERO 0286 SOR JUANA INÉS DE LA CRUZ · AVENIDA PASCUAL ORTIZ RUBIO, SIN NÚMERO, COLONIA UNIÓN DE GUADALUPE, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56606, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE NORTE 15",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.910134,
+          19.283221
+        ]
+      },
+      "properties": {
+        "id": "8a5d3495-38f6-577b-bdae-d9a814be7314",
+        "seccion": 967,
+        "ubicacion": "ESCUELA SECUNDARIA TÉCNICA INDUSTRIAL JUANA DE ASBAJE · CALLE NORTE 13, SIN NÚMERO, COLONIA UNIÓN DE GUADALUPE, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56606, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA SECUNDARIA TÉCNICA INDUSTRIAL JUANA DE ASBAJE · CALLE NORTE 13, SIN NÚMERO, COLONIA UNIÓN DE GUADALUPE, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56606, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE RUIZ CORTINES Y AVENIDA MANUEL ÁVILA CAMACHO",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.906355,
+          19.281937
+        ]
+      },
+      "properties": {
+        "id": "de6d4559-5643-5660-9bc6-94b06b8b3ed1",
+        "seccion": 986,
+        "ubicacion": "ESCUELA JARDÍN DE NIÑOS CUAUHTÉMOC II · AVENIDA ORIENTE 50, NÚMERO 653, COLONIA UNIÓN DE GUADALUPE, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56606, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA JARDÍN DE NIÑOS CUAUHTÉMOC II · AVENIDA ORIENTE 50, NÚMERO 653, COLONIA UNIÓN DE GUADALUPE, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56606, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE NORTE 13 Y CALLE NORTE 11",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.904427,
+          19.278804
+        ]
+      },
+      "properties": {
+        "id": "6129a7cf-1858-5546-8b64-888570b85abe",
+        "seccion": 987,
+        "ubicacion": "CANCHA DE BÁSQUETBOL · CALLE NORTE 10, SIN NÚMERO, COLONIA UNIÓN DE GUADALUPE, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56606, CHALCO, MÉXICO",
+        "domicilio": "CANCHA DE BÁSQUETBOL · CALLE NORTE 10, SIN NÚMERO, COLONIA UNIÓN DE GUADALUPE, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56606, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE ORIENTE 57 Y CALLE ORIENTE 58",
+        "tipo_domicilio": "LUGAR PÚBLICO",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.900082,
+          19.280666
+        ]
+      },
+      "properties": {
+        "id": "edaf0a44-b2b2-5df2-9adb-7ee0fdeb81e0",
+        "seccion": 7430,
+        "ubicacion": "ESCUELA SECUNDARIA OFICIAL NÚMERO 696 JUANA DE ASBAJE · CALLE EDUCACIÓN, NÚMERO 10, COLONIA NUEVA SAN ISIDRO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56605, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA SECUNDARIA OFICIAL NÚMERO 696 JUANA DE ASBAJE · CALLE EDUCACIÓN, NÚMERO 10, COLONIA NUEVA SAN ISIDRO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56605, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CON AVENIDA SAN ÁNGEL",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 2,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.887528,
+          19.272862
+        ]
+      },
+      "properties": {
+        "id": "973b8a39-7b18-5794-b9f5-8506ec48c463",
+        "seccion": 989,
+        "ubicacion": "DOMICILIO PARTICULAR · CALLE VILLAHERMOSA, SIN NÚMERO, COLONIA LA BOMBA, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "domicilio": "DOMICILIO PARTICULAR · CALLE VILLAHERMOSA, SIN NÚMERO, COLONIA LA BOMBA, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "referencia": "ENTRE BOULEVARD CUAUHTÉMOC Y CALLE JOSÉ LÓPEZ PORTILLO",
+        "tipo_domicilio": "PARTICULAR",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.88144099999998,
+          19.278337
+        ]
+      },
+      "properties": {
+        "id": "5c220ade-6380-54c7-957f-1d18934c61a3",
+        "seccion": 990,
+        "ubicacion": "CANCHA DE BÁSQUETBOL · CALLE LUIS ECHEVERRÍA, SIN NÚMERO, SANTA CRUZ AMALINALCO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56609, CHALCO, MÉXICO",
+        "domicilio": "CANCHA DE BÁSQUETBOL · CALLE LUIS ECHEVERRÍA, SIN NÚMERO, SANTA CRUZ AMALINALCO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56609, CHALCO, MÉXICO",
+        "referencia": "FRENTE A LA DELEGACIÓN MUNICIPAL",
+        "tipo_domicilio": "LUGAR PÚBLICO",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.885276,
+          19.276674
+        ]
+      },
+      "properties": {
+        "id": "0d37d885-0dc1-5f1e-a28d-166005a51777",
+        "seccion": 991,
+        "ubicacion": "ESCUELA PRIMARIA IGNACIO MANUEL ALTAMIRANO · CALLE OTILIO AMEZCUA, SIN NÚMERO, COLONIA EMILIANO ZAPATA, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56608, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA IGNACIO MANUEL ALTAMIRANO · CALLE OTILIO AMEZCUA, SIN NÚMERO, COLONIA EMILIANO ZAPATA, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56608, CHALCO, MÉXICO",
+        "referencia": "ESQUINA AVENIDA TIERRA Y LIBERTAD",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 2,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.890817,
+          19.275543
+        ]
+      },
+      "properties": {
+        "id": "6dba4379-31e9-5322-8bef-3662dddb8039",
+        "seccion": 992,
+        "ubicacion": "CANCHA DE BÁSQUETBOL · CALLE JUSTICIA SOCIAL, SIN NÚMERO, COLONIA EMILIANO ZAPATA, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56608, CHALCO, MÉXICO",
+        "domicilio": "CANCHA DE BÁSQUETBOL · CALLE JUSTICIA SOCIAL, SIN NÚMERO, COLONIA EMILIANO ZAPATA, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56608, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE CAMPESINOS",
+        "tipo_domicilio": "LUGAR PÚBLICO",
+        "total_casillas": 2,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.896967,
+          19.271701
+        ]
+      },
+      "properties": {
+        "id": "664f1876-61b3-595d-8b48-fe439916bdba",
+        "seccion": 993,
+        "ubicacion": "ESCUELA JARDÍN DE NIÑOS LÁZARO CÁRDENAS · CALLE 16 DE SEPTIEMBRE, SIN NÚMERO, COLONIA SAN MIGUEL JACALONES I, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56604, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA JARDÍN DE NIÑOS LÁZARO CÁRDENAS · CALLE 16 DE SEPTIEMBRE, SIN NÚMERO, COLONIA SAN MIGUEL JACALONES I, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56604, CHALCO, MÉXICO",
+        "referencia": "ENTRE AVENIDA AQUILES SERDÁN Y CALLE 2 DE ABRIL",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.900175,
+          19.269241
+        ]
+      },
+      "properties": {
+        "id": "c4a8163a-de92-5552-affb-2f15c1e20007",
+        "seccion": 994,
+        "ubicacion": "CANCHAS DE BÁSQUETBOL · CALLE 2 DE MARZO, SIN NÚMERO, COLONIA SAN MIGUEL JACALONES II, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56604, CHALCO, MÉXICO",
+        "domicilio": "CANCHAS DE BÁSQUETBOL · CALLE 2 DE MARZO, SIN NÚMERO, COLONIA SAN MIGUEL JACALONES II, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56604, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE 7 DE MARZO",
+        "tipo_domicilio": "LUGAR PÚBLICO",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.898635,
+          19.275161
+        ]
+      },
+      "properties": {
+        "id": "1dda0b2b-1dbe-5667-a9c9-05d2fce56a08",
+        "seccion": 7208,
+        "ubicacion": "ESCUELA SECUNDARIA OFICIAL NÚMERO 0647 JUAN RULFO · CALLE NOCHEBUENA, SIN NÚMERO, COLONIA NUEVA SAN MIGUEL, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56604, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA SECUNDARIA OFICIAL NÚMERO 0647 JUAN RULFO · CALLE NOCHEBUENA, SIN NÚMERO, COLONIA NUEVA SAN MIGUEL, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56604, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE RETAMA Y CALLE VIOLETA",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 3,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.91282799999999,
+          19.267334
+        ]
+      },
+      "properties": {
+        "id": "0a8f265c-4c6d-5366-bc59-d79fb5f024a7",
+        "seccion": 1017,
+        "ubicacion": "ESCUELA PRIMARIA HUITZILOPOCHTLI · CALLE HUITZILOPOCHTLI, SIN NÚMERO, COLONIA CULTURAS DE MÉXICO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA HUITZILOPOCHTLI · CALLE HUITZILOPOCHTLI, SIN NÚMERO, COLONIA CULTURAS DE MÉXICO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CON AVENIDA TLÁLOC",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90753899999999,
+          19.265435
+        ]
+      },
+      "properties": {
+        "id": "c23464d2-0db5-50cd-b157-e3e194b29f0e",
+        "seccion": 1018,
+        "ubicacion": "OFICINAS DEL CENTRO DE DESARROLLO COMUNITARIO · CALLE MIXES, SIN NÚMERO, COLONIA CULTURAS DE MÉXICO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "domicilio": "OFICINAS DEL CENTRO DE DESARROLLO COMUNITARIO · CALLE MIXES, SIN NÚMERO, COLONIA CULTURAS DE MÉXICO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE CHALCHIUHTLICUE",
+        "tipo_domicilio": "OFICINA PÚBLICA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90596999999998,
+          19.268128
+        ]
+      },
+      "properties": {
+        "id": "f5cbf25d-53e8-55cb-b53b-0860849b345e",
+        "seccion": 1019,
+        "ubicacion": "CANCHA DE BÁSQUETBOL · CALLE MIXTECAS, SIN NÚMERO, COLONIA CULTURAS DE MÉXICO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "domicilio": "CANCHA DE BÁSQUETBOL · CALLE MIXTECAS, SIN NÚMERO, COLONIA CULTURAS DE MÉXICO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "referencia": "ESQUINA AVENIDA TEXCATLIPOCA",
+        "tipo_domicilio": "LUGAR PÚBLICO",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.904458,
+          19.269713
+        ]
+      },
+      "properties": {
+        "id": "1ae0f170-39fb-5f01-9eb2-d5d442d27017",
+        "seccion": 1020,
+        "ubicacion": "ESCUELA SECUNDARIA OFICIAL NÚMERO 627 CUITLÁHUAC · AVENIDA TEXCATLIPOCA, SIN NÚMERO, COLONIA CULTURAS DE MÉXICO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA SECUNDARIA OFICIAL NÚMERO 627 CUITLÁHUAC · AVENIDA TEXCATLIPOCA, SIN NÚMERO, COLONIA CULTURAS DE MÉXICO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE YAQUIS Y CALLE TARASCOS",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.902094,
+          19.268431
+        ]
+      },
+      "properties": {
+        "id": "d2dcdda1-ad23-586b-9ecc-a5867ff24e9f",
+        "seccion": 1021,
+        "ubicacion": "ESTACIONAMIENTO DE LA OFICINA DEL SISTEMA MUNICIPAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA DE CHALCO, ESTADO DE MÉXICO · AVENIDA SOLIDARIDAD, NÚMERO 798, COLONIA CULTURAS DE MÉXICO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "domicilio": "ESTACIONAMIENTO DE LA OFICINA DEL SISTEMA MUNICIPAL PARA EL DESARROLLO INTEGRAL DE LA FAMILIA DE CHALCO, ESTADO DE MÉXICO · AVENIDA SOLIDARIDAD, NÚMERO 798, COLONIA CULTURAS DE MÉXICO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "referencia": "CASI ESQUINA CALLE CHALCHIUHTLICUE",
+        "tipo_domicilio": "LUGAR PÚBLICO",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.899374,
+          19.264771
+        ]
+      },
+      "properties": {
+        "id": "d6b96c42-e0e9-567c-a62e-caf36a00e6aa",
+        "seccion": 1022,
+        "ubicacion": "OFICINAS DEL COMISARIADO EJIDAL · CALLE CARRILLO PUERTO SIN NÚMERO, COLONIA CHALCO CENTRO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "domicilio": "OFICINAS DEL COMISARIADO EJIDAL · CALLE CARRILLO PUERTO SIN NÚMERO, COLONIA CHALCO CENTRO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "referencia": "CASI ESQUINA BOULEVARD CUAUHTÉMOC PONIENTE",
+        "tipo_domicilio": "OFICINA PÚBLICA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.894971,
+          19.266503
+        ]
+      },
+      "properties": {
+        "id": "4eb67d0a-2f08-5e10-b2cc-beb70ee37baa",
+        "seccion": 1023,
+        "ubicacion": "DOMICILIO PARTICULAR · CALLE PINO SUÁREZ, SIN NÚMERO, COLONIA EJIDAL, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "domicilio": "DOMICILIO PARTICULAR · CALLE PINO SUÁREZ, SIN NÚMERO, COLONIA EJIDAL, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE COVARRUBIAS",
+        "tipo_domicilio": "PARTICULAR",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.88804100000002,
+          19.270013
+        ]
+      },
+      "properties": {
+        "id": "d101fee6-36f8-5441-914c-e032c682fbd2",
+        "seccion": 1024,
+        "ubicacion": "DELEGACIÓN MUNICIPAL · CALLE 12 DE OCTUBRE, SIN NÚMERO, COLONIA LA BOMBA, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "domicilio": "DELEGACIÓN MUNICIPAL · CALLE 12 DE OCTUBRE, SIN NÚMERO, COLONIA LA BOMBA, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE CIPRÉS Y CALLE PUERTO VALLARTA",
+        "tipo_domicilio": "OFICINA PÚBLICA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.888067,
+          19.267608
+        ]
+      },
+      "properties": {
+        "id": "b099273a-2128-588e-ad15-02a67540719c",
+        "seccion": 1025,
+        "ubicacion": "ESCUELA PRIMARIA DOCTOR GUSTAVO BAZ · AVENIDA TIZAPA, SIN NÚMERO, COLONIA CASCO DE SAN JUAN, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA DOCTOR GUSTAVO BAZ · AVENIDA TIZAPA, SIN NÚMERO, COLONIA CASCO DE SAN JUAN, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE INSURGENTES",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.895654,
+          19.261402
+        ]
+      },
+      "properties": {
+        "id": "d7a4940c-1ae3-5311-965d-12ea2879093c",
+        "seccion": 1026,
+        "ubicacion": "PARQUE MUNICIPAL CHALCO · CALLE REFORMA, SIN NÚMERO, COLONIA CHALCO CENTRO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "domicilio": "PARQUE MUNICIPAL CHALCO · CALLE REFORMA, SIN NÚMERO, COLONIA CHALCO CENTRO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "referencia": "ENTRE AVENIDA CUAUHTÉMOC Y CALLE PORFIRIO DÍAZ",
+        "tipo_domicilio": "LUGAR PÚBLICO",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.902232,
+          19.260857
+        ]
+      },
+      "properties": {
+        "id": "1bf7d205-bacf-5a7c-9e1e-a83783f7e64a",
+        "seccion": 1027,
+        "ubicacion": "EX EDIFICIO DEL SISTEMA MUNICIPAL DEL DESARROLLO INTEGRAL PARA LA FAMILIA · CALLE VALIENTES, NÚMERO 26, BARRIO SAN SEBASTIÁN, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "domicilio": "EX EDIFICIO DEL SISTEMA MUNICIPAL DEL DESARROLLO INTEGRAL PARA LA FAMILIA · CALLE VALIENTES, NÚMERO 26, BARRIO SAN SEBASTIÁN, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE BENITO JUÁREZ",
+        "tipo_domicilio": "LUGAR PÚBLICO",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.92035099999998,
+          19.255706
+        ]
+      },
+      "properties": {
+        "id": "3a434c7b-fc75-57da-a50c-96a275ddff85",
+        "seccion": 1035,
+        "ubicacion": "DOMICILIO PARTICULAR · CALLE CRISANTEMOS, SIN NÚMERO, COLONIA JARDINES DE CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "domicilio": "DOMICILIO PARTICULAR · CALLE CRISANTEMOS, SIN NÚMERO, COLONIA JARDINES DE CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE MIRASOL",
+        "tipo_domicilio": "PARTICULAR",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.91887800000002,
+          19.256777
+        ]
+      },
+      "properties": {
+        "id": "fa81de56-0172-5719-a305-4cd812a490d8",
+        "seccion": 1036,
+        "ubicacion": "ESCUELA JARDÍN DE NIÑOS EFRAÍN HUERTA · CALLE PALMITOS, SIN NÚMERO, COLONIA JARDINES DE CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA JARDÍN DE NIÑOS EFRAÍN HUERTA · CALLE PALMITOS, SIN NÚMERO, COLONIA JARDINES DE CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "referencia": "ESQUINA AVENIDA CRISANTEMOS",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 2,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.915598,
+          19.258478
+        ]
+      },
+      "properties": {
+        "id": "a0855b0e-fd34-5df1-8e3e-8a8f08b6ccd9",
+        "seccion": 1037,
+        "ubicacion": "ESCUELA TELESECUNDARIA NÚMERO 372 IGNACIO RAMÍREZ · CALLE FLOR SILVESTRE, SIN NÚMERO, COLONIA JARDINES DE CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA TELESECUNDARIA NÚMERO 372 IGNACIO RAMÍREZ · CALLE FLOR SILVESTRE, SIN NÚMERO, COLONIA JARDINES DE CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE MARGARITAS",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 2,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.91639499999998,
+          19.264112
+        ]
+      },
+      "properties": {
+        "id": "cdb807a6-747e-5411-955e-cb22f2cf535a",
+        "seccion": 1038,
+        "ubicacion": "ESCUELA SECUNDARIA OFICIAL 0646 FRIDA KAHLO · CALLE LAS FLORES, SIN NÚMERO, COLONIA JARDINES DE CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA SECUNDARIA OFICIAL 0646 FRIDA KAHLO · CALLE LAS FLORES, SIN NÚMERO, COLONIA JARDINES DE CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE DALIA Y CALLE ORQUÍDEAS",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.91123999999999,
+          19.263699
+        ]
+      },
+      "properties": {
+        "id": "8a1877a0-0e67-57ec-984b-63d51b90c5f0",
+        "seccion": 1039,
+        "ubicacion": "CENTRO DE SALUD JARDINES DEL INSTITUTO DE SALUD DEL ESTADO DE MÉXICO · AVENIDA CRISANTEMOS, SIN NÚMERO, COLONIA JARDINES DE CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "domicilio": "CENTRO DE SALUD JARDINES DEL INSTITUTO DE SALUD DEL ESTADO DE MÉXICO · AVENIDA CRISANTEMOS, SIN NÚMERO, COLONIA JARDINES DE CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56607, CHALCO, MÉXICO",
+        "referencia": "CASI ESQUINA AVENIDA TLÁLOC",
+        "tipo_domicilio": "LUGAR PÚBLICO",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.904574,
+          19.253139
+        ]
+      },
+      "properties": {
+        "id": "b8be1876-d959-5657-aa03-d101e327e62e",
+        "seccion": 7433,
+        "ubicacion": "ESCUELA PRIMARIA DE TIEMPO COMPLETO OCTAVIO PAZ · CALLE SAN SEBASTIÁN, SIN NÚMERO, BARRIO SAN SEBASTIÁN, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA DE TIEMPO COMPLETO OCTAVIO PAZ · CALLE SAN SEBASTIÁN, SIN NÚMERO, BARRIO SAN SEBASTIÁN, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "referencia": "CASI ESQUINA AVENIDA LAS TORRES",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 3,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.898358,
+          19.258297
+        ]
+      },
+      "properties": {
+        "id": "5d45a754-a710-50a1-87d3-2e5d5d1278fc",
+        "seccion": 1041,
+        "ubicacion": "DOMICILIO PARTICULAR · CALLE ALZATE, NÚMERO 22, BARRIO LA CONCHITA, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "domicilio": "DOMICILIO PARTICULAR · CALLE ALZATE, NÚMERO 22, BARRIO LA CONCHITA, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE NIÑO ARTILLERO",
+        "tipo_domicilio": "PARTICULAR",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.894388,
+          19.256438
+        ]
+      },
+      "properties": {
+        "id": "d55872eb-ddad-53c1-a859-5de16d9599bc",
+        "seccion": 1042,
+        "ubicacion": "DOMICILIO PARTICULAR · CALLE NIÑO ARTILLERO, MANZANA 3, LOTE 3, BARRIO LA CONCHITA, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "domicilio": "DOMICILIO PARTICULAR · CALLE NIÑO ARTILLERO, MANZANA 3, LOTE 3, BARRIO LA CONCHITA, CHALCO DE DÍAZ COVARRUBIAS, CÓDIGO POSTAL 56600, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE LOS REYES",
+        "tipo_domicilio": "PARTICULAR",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.85923599999998,
+          19.300987
+        ]
+      },
+      "properties": {
+        "id": "19922740-76cd-5c9e-98aa-392054af7ccc",
+        "seccion": 1044,
+        "ubicacion": "ESCUELA SECUNDARIA OFICIAL 1033 RICARDO FLORES MAGÓN · PRIVADA RÍO VERDE, SIN NÚMERO, COLONIA AMPLIACIÓN GUADALUPE, SAN MARCOS HUIXTOCO, CÓDIGO POSTAL 56643, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA SECUNDARIA OFICIAL 1033 RICARDO FLORES MAGÓN · PRIVADA RÍO VERDE, SIN NÚMERO, COLONIA AMPLIACIÓN GUADALUPE, SAN MARCOS HUIXTOCO, CÓDIGO POSTAL 56643, CHALCO, MÉXICO",
+        "referencia": "ENTRE CAMINO REAL Y RÍO RHÍN",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 2,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.865753,
+          19.295603
+        ]
+      },
+      "properties": {
+        "id": "5fcb754e-cce5-5060-a452-1becbfa6f0bb",
+        "seccion": 1045,
+        "ubicacion": "ESCUELA SECUNDARIA GENERAL FEDERALIZADA NÚMERO 144 JUAN ESCUTIA · AVENIDA EJIDAL, NÚMERO 1, SAN MARCOS HUIXTOCO, CÓDIGO POSTAL 56643, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA SECUNDARIA GENERAL FEDERALIZADA NÚMERO 144 JUAN ESCUTIA · AVENIDA EJIDAL, NÚMERO 1, SAN MARCOS HUIXTOCO, CÓDIGO POSTAL 56643, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE SAN ÁNGEL",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.86762300000001,
+          19.294068
+        ]
+      },
+      "properties": {
+        "id": "072ebc24-08e6-5c12-8a0b-73e486a55b8d",
+        "seccion": 1046,
+        "ubicacion": "DOMICILIO PARTICULAR · CALLE PERA, SIN NÚMERO, SAN MARCOS HUIXTOCO, CÓDIGO POSTAL 56643, CHALCO, MÉXICO",
+        "domicilio": "DOMICILIO PARTICULAR · CALLE PERA, SIN NÚMERO, SAN MARCOS HUIXTOCO, CÓDIGO POSTAL 56643, CHALCO, MÉXICO",
+        "referencia": "ESQUINA AVENIDA EJIDAL",
+        "tipo_domicilio": "PARTICULAR",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.863188,
+          19.26988
+        ]
+      },
+      "properties": {
+        "id": "188c1aaf-2c1b-5941-bb06-d244f2c1edbb",
+        "seccion": 1047,
+        "ubicacion": "ESCUELA TELESECUNDARIA JUAN RUIZ DE ALARCÓN · CALLE FRANCISCO I. MADERO, SIN NÚMERO, SAN LUCAS AMALINALCO, CÓDIGO POSTAL 56642, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA TELESECUNDARIA JUAN RUIZ DE ALARCÓN · CALLE FRANCISCO I. MADERO, SIN NÚMERO, SAN LUCAS AMALINALCO, CÓDIGO POSTAL 56642, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE NIÑO ARTILLERO Y CALLE INDEPENDENCIA",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 2,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.83912,
+          19.277925
+        ]
+      },
+      "properties": {
+        "id": "1ccb55f6-427b-5815-935b-1edb4799a1c6",
+        "seccion": 1048,
+        "ubicacion": "ESCUELA SECUNDARIA 0224 RAMON LÓPEZ VELARDE · CALLE ARBOLEDAS, SIN NÚMERO, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56644, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA SECUNDARIA 0224 RAMON LÓPEZ VELARDE · CALLE ARBOLEDAS, SIN NÚMERO, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56644, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE RUBÉN DARÍO U OYAMEL Y CALLE MIGUEL HIDALGO",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.833764,
+          19.275934
+        ]
+      },
+      "properties": {
+        "id": "08c9b961-40e9-5c5c-a130-35d47cf2a6c7",
+        "seccion": 1049,
+        "ubicacion": "CENTRO DE ESTUDIOS TECNOLÓGICOS INDUSTRIAL Y DE SERVICIOS NÚMERO 96 · CALLE EMILIANO ZAPATA, SIN NÚMERO, COLONIA LA MORA, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56644, CHALCO, MÉXICO",
+        "domicilio": "CENTRO DE ESTUDIOS TECNOLÓGICOS INDUSTRIAL Y DE SERVICIOS NÚMERO 96 · CALLE EMILIANO ZAPATA, SIN NÚMERO, COLONIA LA MORA, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56644, CHALCO, MÉXICO",
+        "referencia": "JUNTO A LA BARRANCA",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.81887599999999,
+          19.272512
+        ]
+      },
+      "properties": {
+        "id": "3b6d9abd-3dba-5902-b2f2-4d846d111caf",
+        "seccion": 1050,
+        "ubicacion": "ESCUELA PRIMARIA RICARDO FLORES MAGÓN · CALLE NEZAHUALCÓYOTL, SIN NÚMERO, BARRIO ATLAHUITE, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56644, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA RICARDO FLORES MAGÓN · CALLE NEZAHUALCÓYOTL, SIN NÚMERO, BARRIO ATLAHUITE, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56644, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE CONSTITUCIONAL Y AVENIDA NACIONAL",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 2,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.831316,
+          19.27276
+        ]
+      },
+      "properties": {
+        "id": "01fe132c-8522-5641-a913-865dc19462e6",
+        "seccion": 1051,
+        "ubicacion": "ESCUELA JARDÍN DE NIÑOS SOR JUANA INÉS DE LA CRUZ · CALLE FRANCISCO SARABIA, NÚMERO 6, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56644, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA JARDÍN DE NIÑOS SOR JUANA INÉS DE LA CRUZ · CALLE FRANCISCO SARABIA, NÚMERO 6, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56644, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE RICARDO VICTORIO Y CALLEJÓN FRANCISCO SARABIA",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.856888,
+          19.26287
+        ]
+      },
+      "properties": {
+        "id": "a39c3c2b-fcd2-5472-a0ad-078638b772f7",
+        "seccion": 1053,
+        "ubicacion": "ESCUELA PRIMARIA FEDERAL BENITO JUÁREZ, TURNO MATUTINO Y ESCUELA PRIMARIA FEDERAL ADOLFO LÓPEZ MATEOS, TURNO VESPERTINO · CALLE JOSÉ MARÍA MORELOS Y PAVÓN NORTE, NÚMERO 1, SAN GREGORIO CUAUTZINGO, CÓDIGO POSTAL 56640, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA FEDERAL BENITO JUÁREZ, TURNO MATUTINO Y ESCUELA PRIMARIA FEDERAL ADOLFO LÓPEZ MATEOS, TURNO VESPERTINO · CALLE JOSÉ MARÍA MORELOS Y PAVÓN NORTE, NÚMERO 1, SAN GREGORIO CUAUTZINGO, CÓDIGO POSTAL 56640, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALZADA BENITO JUÁREZ ORIENTE",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.858127,
+          19.257185
+        ]
+      },
+      "properties": {
+        "id": "673a761f-b15b-5ed2-a439-fca2ddd19345",
+        "seccion": 7438,
+        "ubicacion": "DELEGACIÓN MUNICIPAL · AVENIDA JOSÉ MARÍA MORELOS Y PAVÓN SUR, NÚMERO 2, SAN GREGORIO CUAUTZINGO, CÓDIGO POSTAL 56640, CHALCO, MÉXICO",
+        "domicilio": "DELEGACIÓN MUNICIPAL · AVENIDA JOSÉ MARÍA MORELOS Y PAVÓN SUR, NÚMERO 2, SAN GREGORIO CUAUTZINGO, CÓDIGO POSTAL 56640, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CON CALLEJÓN GARCÍA",
+        "tipo_domicilio": "OFICINA PÚBLICA",
+        "total_casillas": 2,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.82254,
+          19.260226
+        ]
+      },
+      "properties": {
+        "id": "93d65650-07c1-533b-a958-d036cca9e062",
+        "seccion": 1056,
+        "ubicacion": "ESCUELA TELESECUNDARIA OFICIAL NÚMERO 106 AGUSTÍN FRANCO FLORES · CALLE SONORA, NÚMERO 23, SANTA MARÍA HUEXOCULCO, CÓDIGO POSTAL 56646, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA TELESECUNDARIA OFICIAL NÚMERO 106 AGUSTÍN FRANCO FLORES · CALLE SONORA, NÚMERO 23, SANTA MARÍA HUEXOCULCO, CÓDIGO POSTAL 56646, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE MORELIA Y CALLE SAN MIGUEL DE ALLENDE",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.81786999999998,
+          19.258105
+        ]
+      },
+      "properties": {
+        "id": "529c9f87-0100-5784-94ee-5c99ec9172a9",
+        "seccion": 1057,
+        "ubicacion": "DOMICILIO PARTICULAR · CALLE 2 DE ABRIL, NÚMERO 60, SANTA MARÍA HUEXOCULCO, CÓDIGO POSTAL 56646, CHALCO, MÉXICO",
+        "domicilio": "DOMICILIO PARTICULAR · CALLE 2 DE ABRIL, NÚMERO 60, SANTA MARÍA HUEXOCULCO, CÓDIGO POSTAL 56646, CHALCO, MÉXICO",
+        "referencia": "A UN COSTADO DEL PUENTE",
+        "tipo_domicilio": "PARTICULAR",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.820724,
+          19.253224
+        ]
+      },
+      "properties": {
+        "id": "14f08bdf-b789-5be0-b870-d9ce2a548443",
+        "seccion": 1058,
+        "ubicacion": "ESCUELA SECUNDARIA TÉCNICA 133 MIGUEL ALEMÁN · CALLE VICENTE GUERRERO ORIENTE, SIN NÚMERO, SANTA MARÍA HUEXOCULCO, CÓDIGO POSTAL 56646, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA SECUNDARIA TÉCNICA 133 MIGUEL ALEMÁN · CALLE VICENTE GUERRERO ORIENTE, SIN NÚMERO, SANTA MARÍA HUEXOCULCO, CÓDIGO POSTAL 56646, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE BENITO JUÁREZ Y CALLE NACIONAL",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.82069999999999,
+          19.256917
+        ]
+      },
+      "properties": {
+        "id": "146783e2-c360-569d-84e7-421d35a718ee",
+        "seccion": 1059,
+        "ubicacion": "ESCUELA PRIMARIA FEDERALIZADA PROFESOR RAFAEL M. NAVAS TURNO MATUTINO Y O GENERAL LÁZARO CÁRDENAS TURNO VESPERTINO · CALLE BENITO JUÁREZ, NÚMERO 1, SANTA MARÍA HUEXOCULCO, CÓDIGO POSTAL 56646, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA FEDERALIZADA PROFESOR RAFAEL M. NAVAS TURNO MATUTINO Y O GENERAL LÁZARO CÁRDENAS TURNO VESPERTINO · CALLE BENITO JUÁREZ, NÚMERO 1, SANTA MARÍA HUEXOCULCO, CÓDIGO POSTAL 56646, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE HIDALGO PONIENTE",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.823328,
+          19.257532
+        ]
+      },
+      "properties": {
+        "id": "6e81e1d5-b917-53d4-92f0-2fdfec7e3046",
+        "seccion": 1060,
+        "ubicacion": "DOMICILIO PARTICULAR · CALLE HIDALGO PONIENTE, NÚMERO 27, SANTA MARÍA HUEXOCULCO, CÓDIGO POSTAL 56646, CHALCO, MÉXICO",
+        "domicilio": "DOMICILIO PARTICULAR · CALLE HIDALGO PONIENTE, NÚMERO 27, SANTA MARÍA HUEXOCULCO, CÓDIGO POSTAL 56646, CHALCO, MÉXICO",
+        "referencia": "CASI ESQUINA CALLE GENOVEVO DE LA O",
+        "tipo_domicilio": "PARTICULAR",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.91620299999998,
+          19.235997
+        ]
+      },
+      "properties": {
+        "id": "f3726769-b674-517d-aad5-ddde22cb8cc2",
+        "seccion": 1062,
+        "ubicacion": "ESCUELA PRIMARIA FEDERAL ANÁHUAC · AVENIDA JUAN ESCUTIA MIGUEL HIDALGO, SIN NÚMERO, SAN MARTÍN XICO NUEVO, CÓDIGO POSTAL 56625, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA FEDERAL ANÁHUAC · AVENIDA JUAN ESCUTIA MIGUEL HIDALGO, SIN NÚMERO, SAN MARTÍN XICO NUEVO, CÓDIGO POSTAL 56625, CHALCO, MÉXICO",
+        "referencia": "CASI ESQUINA CALLE INDEPENDENCIA",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.92530399999998,
+          19.230601
+        ]
+      },
+      "properties": {
+        "id": "478386d7-14d4-5103-84d5-070db16670ca",
+        "seccion": 1063,
+        "ubicacion": "JARDÍN DE NIÑOS GENARO ESTRADA · CALLE DE LA ROSA, SIN NÚMERO, SAN MATEO HUITZILZINGO, CÓDIGO POSTAL 56625, CHALCO, MÉXICO",
+        "domicilio": "JARDÍN DE NIÑOS GENARO ESTRADA · CALLE DE LA ROSA, SIN NÚMERO, SAN MATEO HUITZILZINGO, CÓDIGO POSTAL 56625, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE ALFREDO BARANDA Y AVENIDA INDEPENDENCIA",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.92595799999998,
+          19.227742
+        ]
+      },
+      "properties": {
+        "id": "8f89f969-4e15-52cd-9060-79024eee6878",
+        "seccion": 1064,
+        "ubicacion": "PLAZA DE LA DELEGACIÓN MUNICIPAL · AVENIDA INDEPENDENCIA, SIN NÚMERO, SAN MATEO HUITZILZINGO, CÓDIGO POSTAL 56625, CHALCO, MÉXICO",
+        "domicilio": "PLAZA DE LA DELEGACIÓN MUNICIPAL · AVENIDA INDEPENDENCIA, SIN NÚMERO, SAN MATEO HUITZILZINGO, CÓDIGO POSTAL 56625, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CON CALLE 16 DE SEPTIEMBRE",
+        "tipo_domicilio": "LUGAR PÚBLICO",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.84600500000002,
+          19.241811
+        ]
+      },
+      "properties": {
+        "id": "dd09cf8b-52d2-5459-8c34-b8274c3ce356",
+        "seccion": 7219,
+        "ubicacion": "ESCUELA PRIMARIA FEDERALIZADA VICENTE GUERRERO · CALLE FRANCISCO VILLA, NÚMERO 1, LA CANDELARIA TLAPALA, CÓDIGO POSTAL 56641, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA FEDERALIZADA VICENTE GUERRERO · CALLE FRANCISCO VILLA, NÚMERO 1, LA CANDELARIA TLAPALA, CÓDIGO POSTAL 56641, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE MANUEL HERNÁNDEZ Y PROLONGACIÓN GUERRERO",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 3,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.816213,
+          19.225384
+        ]
+      },
+      "properties": {
+        "id": "2dbdc38a-052c-5e8d-a544-19987d65eef9",
+        "seccion": 1066,
+        "ubicacion": "JARDÍN DE NIÑOS CONSUELO R. FERNÁNDEZ ALBARRÁN · CALLE GERANIO, SIN NÚMERO, SAN MATEO TEZOQUIPAN MIRAFLORES, CÓDIGO POSTAL 56645, CHALCO, MÉXICO",
+        "domicilio": "JARDÍN DE NIÑOS CONSUELO R. FERNÁNDEZ ALBARRÁN · CALLE GERANIO, SIN NÚMERO, SAN MATEO TEZOQUIPAN MIRAFLORES, CÓDIGO POSTAL 56645, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE TULIPÁN",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.81127800000002,
+          19.226983
+        ]
+      },
+      "properties": {
+        "id": "d454a96b-680d-5573-863d-4f32e8643a92",
+        "seccion": 1067,
+        "ubicacion": "DOMICILIO PARTICULAR · CALLE JOSEFA ORTIZ DE DOMÍNGUEZ, NÚMERO 12, SAN MATEO TEZOQUIPAN MIRAFLORES, CÓDIGO POSTAL 56647, CHALCO, MÉXICO",
+        "domicilio": "DOMICILIO PARTICULAR · CALLE JOSEFA ORTIZ DE DOMÍNGUEZ, NÚMERO 12, SAN MATEO TEZOQUIPAN MIRAFLORES, CÓDIGO POSTAL 56647, CHALCO, MÉXICO",
+        "referencia": "CASI ESQUINA CALLE MEJORADA",
+        "tipo_domicilio": "PARTICULAR",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.810403,
+          19.223283
+        ]
+      },
+      "properties": {
+        "id": "5430913d-e64d-5670-ba57-f83dda5ba0f6",
+        "seccion": 1068,
+        "ubicacion": "CANCHA DEPORTIVA EL ZAPOTE · AVENIDA EUFEMIO ZAPATA, SIN NÚMERO, SAN MATEO TEZOQUIPAN MIRAFLORES, CÓDIGO POSTAL 56645, CHALCO, MÉXICO",
+        "domicilio": "CANCHA DEPORTIVA EL ZAPOTE · AVENIDA EUFEMIO ZAPATA, SIN NÚMERO, SAN MATEO TEZOQUIPAN MIRAFLORES, CÓDIGO POSTAL 56645, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE PLAN DE AYALA",
+        "tipo_domicilio": "LUGAR PÚBLICO",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.818508,
+          19.223382
+        ]
+      },
+      "properties": {
+        "id": "2fa3f14c-2edd-53e8-a679-2ea2bd4cadab",
+        "seccion": 1069,
+        "ubicacion": "ESCUELA PRIMARIA TIERRA Y LIBERTAD · CALLE CIRUELA, SIN NÚMERO, SAN MATEO TEZOQUIPAN MIRAFLORES, CÓDIGO POSTAL 56645, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA TIERRA Y LIBERTAD · CALLE CIRUELA, SIN NÚMERO, SAN MATEO TEZOQUIPAN MIRAFLORES, CÓDIGO POSTAL 56645, CHALCO, MÉXICO",
+        "referencia": "CASI ESQUINA CALLE SIN NOMBRE",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.908871,
+          19.217291
+        ]
+      },
+      "properties": {
+        "id": "a411fbf1-35c2-510d-956b-19b3b5d78646",
+        "seccion": 1070,
+        "ubicacion": "EXPLANADA DE LA DELEGACIÓN MUNICIPAL · CALLE INDEPENDENCIA, SIN NÚMERO, SAN PABLO ATLAZALPAN, CÓDIGO POSTAL 56620, CHALCO, MÉXICO",
+        "domicilio": "EXPLANADA DE LA DELEGACIÓN MUNICIPAL · CALLE INDEPENDENCIA, SIN NÚMERO, SAN PABLO ATLAZALPAN, CÓDIGO POSTAL 56620, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE PROGRESO Y CALLE 16 DE SEPTIEMBRE",
+        "tipo_domicilio": "LUGAR PÚBLICO",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.904383,
+          19.2185
+        ]
+      },
+      "properties": {
+        "id": "5e8e566b-1d94-55c8-b929-8f8e3f5159c6",
+        "seccion": 1071,
+        "ubicacion": "DOMICILIO PARTICULAR · CALLE MORELOS ORIENTE, NÚMERO 11, SAN PABLO ATLAZALPAN, CÓDIGO POSTAL 56620, CHALCO, MÉXICO",
+        "domicilio": "DOMICILIO PARTICULAR · CALLE MORELOS ORIENTE, NÚMERO 11, SAN PABLO ATLAZALPAN, CÓDIGO POSTAL 56620, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE GUADALUPE VICTORIA Y CALLEJÓN DEL MUERTO O LIBERTAD",
+        "tipo_domicilio": "PARTICULAR",
+        "total_casillas": 2,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.91352600000002,
+          19.213862
+        ]
+      },
+      "properties": {
+        "id": "506e81b3-2ab3-5a18-8236-9b1286c22be8",
+        "seccion": 1073,
+        "ubicacion": "ESCUELA PRIMARIA JOSÉ VICENTE VILLADA, MATUTINO, JUAN ESCUTIA, VESPERTINO · CALLE CAMPO FLORIDO, SIN NÚMERO, SAN PABLO ATLAZALPAN, CÓDIGO POSTAL 56620, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA JOSÉ VICENTE VILLADA, MATUTINO, JUAN ESCUTIA, VESPERTINO · CALLE CAMPO FLORIDO, SIN NÚMERO, SAN PABLO ATLAZALPAN, CÓDIGO POSTAL 56620, CHALCO, MÉXICO",
+        "referencia": "ESQUINA PROLONGACIÓN ÁVILA CAMACHO",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 2,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.93026,
+          19.210892
+        ]
+      },
+      "properties": {
+        "id": "76bc573a-7398-59c2-bf55-9cf3af67f74a",
+        "seccion": 1074,
+        "ubicacion": "CENTRO COMUNITARIO CASA DE LA TERCERA EDAD · CALLE INDEPENDENCIA PONIENTE, SIN NÚMERO, SANTA CATARINA AYOTZINGO, CÓDIGO POSTAL 56623, CHALCO, MÉXICO",
+        "domicilio": "CENTRO COMUNITARIO CASA DE LA TERCERA EDAD · CALLE INDEPENDENCIA PONIENTE, SIN NÚMERO, SANTA CATARINA AYOTZINGO, CÓDIGO POSTAL 56623, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CON CALLE MORELOS NORTE",
+        "tipo_domicilio": "LUGAR PÚBLICO",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.9293,
+          19.209262
+        ]
+      },
+      "properties": {
+        "id": "b142aa2a-8e55-53d7-a944-ec8c582d461a",
+        "seccion": 1075,
+        "ubicacion": "ESCUELA SECUNDARIA OFICIAL NÚMERO 325 JUAN ALDAMA · AVENIDA HERNÁN CORTÉS, SIN NÚMERO, SANTA CATARINA AYOTZINGO, CÓDIGO POSTAL 56623, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA SECUNDARIA OFICIAL NÚMERO 325 JUAN ALDAMA · AVENIDA HERNÁN CORTÉS, SIN NÚMERO, SANTA CATARINA AYOTZINGO, CÓDIGO POSTAL 56623, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE EMILIANO ZAPATA Y CALLE ITURBIDE NORTE",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.93334199999998,
+          19.20787
+        ]
+      },
+      "properties": {
+        "id": "48141adf-2b14-5272-ba72-9f409525d866",
+        "seccion": 1076,
+        "ubicacion": "DOMICILIO PARTICULAR · CALLE 29 DE SEPTIEMBRE, SIN NÚMERO, BARRIO SAN MIGUEL, SANTA CATARINA AYOTZINGO, CÓDIGO POSTAL 56623, CHALCO, MÉXICO",
+        "domicilio": "DOMICILIO PARTICULAR · CALLE 29 DE SEPTIEMBRE, SIN NÚMERO, BARRIO SAN MIGUEL, SANTA CATARINA AYOTZINGO, CÓDIGO POSTAL 56623, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CALLE SAN MIGUEL",
+        "tipo_domicilio": "PARTICULAR",
+        "total_casillas": 2,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.96473899999998,
+          19.210225
+        ]
+      },
+      "properties": {
+        "id": "dacf057f-d2c9-575f-87b6-3c3648d399a9",
+        "seccion": 1077,
+        "ubicacion": "ESCUELA PRIMARIA MARGARITA MAZA DE JUÁREZ · CALLE ALMOLOYA, SIN NÚMERO, SAN JUAN Y SAN PEDRO TEZOMPA, CÓDIGO POSTAL 56624, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA MARGARITA MAZA DE JUÁREZ · CALLE ALMOLOYA, SIN NÚMERO, SAN JUAN Y SAN PEDRO TEZOMPA, CÓDIGO POSTAL 56624, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLEJÓN ÁLAMO Y CALLEJÓN DE ALMOLOYA",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.960398,
+          19.206458
+        ]
+      },
+      "properties": {
+        "id": "c941fbbe-f9cd-574c-af5a-e2e010c8b6c7",
+        "seccion": 1078,
+        "ubicacion": "ESCUELA PRIMARIA FEDERAL PROFESOR OTILIO MONTAÑO TURNO VESPERTINO, INGENIERO RAFAEL GARCÍA MORENO TURNO MATUTINO · AVENIDA BENITO JUÁREZ, SIN NÚMERO, SAN JUAN Y SAN PEDRO TEZOMPA, CÓDIGO POSTAL 56624, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA FEDERAL PROFESOR OTILIO MONTAÑO TURNO VESPERTINO, INGENIERO RAFAEL GARCÍA MORENO TURNO MATUTINO · AVENIDA BENITO JUÁREZ, SIN NÚMERO, SAN JUAN Y SAN PEDRO TEZOMPA, CÓDIGO POSTAL 56624, CHALCO, MÉXICO",
+        "referencia": "CASI ESQUINA CALLE REFORMA",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.96275100000001,
+          19.202695
+        ]
+      },
+      "properties": {
+        "id": "915fdf16-6753-5ac1-a67b-82699c95f2da",
+        "seccion": 1079,
+        "ubicacion": "ESCUELA SECUNDARIA OFICIAL NÚMERO 0475 PROFESOR ALFONSO DEL VALLE SALCEDO · CALLE EDUCACIÓN, SIN NÚMERO, BARRIO LA LUZ, SAN JUAN Y SAN PEDRO TEZOMPA, CÓDIGO POSTAL 56624, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA SECUNDARIA OFICIAL NÚMERO 0475 PROFESOR ALFONSO DEL VALLE SALCEDO · CALLE EDUCACIÓN, SIN NÚMERO, BARRIO LA LUZ, SAN JUAN Y SAN PEDRO TEZOMPA, CÓDIGO POSTAL 56624, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CERRADA EDUCACIÓN",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 2,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.918944,
+          19.236255
+        ]
+      },
+      "properties": {
+        "id": "e972a7ca-7e1f-5ed8-94f4-08acc0e8112a",
+        "seccion": 1080,
+        "ubicacion": "ESCUELA PRIMARIA BENITO JUÁREZ · CALLE SAN LORENZO, NÚMERO 69, SAN LORENZO CHIMALPA, CÓDIGO POSTAL 56625, CHALCO, MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA BENITO JUÁREZ · CALLE SAN LORENZO, NÚMERO 69, SAN LORENZO CHIMALPA, CÓDIGO POSTAL 56625, CHALCO, MÉXICO",
+        "referencia": "ESQUINA CON CALLE DEL PANTEÓN",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 2,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.848799,
+          19.263164
+        ]
+      },
+      "properties": {
+        "id": "686ef289-34c3-580d-893a-f85a70a64b36",
+        "seccion": 6814,
+        "ubicacion": "ESCUELA PRIMARIA JOSÉ CARBAJAL GARCÍA · BOULEVARD LOS HÉROES CHALCO, SIN NÚMERO, CONJUNTO HABITACIONAL URBANO LOS HÉROES CHALCO, SAN GREGORIO CUAUTZINGO, CÓDIGO POSTAL 56644, CHALCO, ESTADO DE MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA JOSÉ CARBAJAL GARCÍA · BOULEVARD LOS HÉROES CHALCO, SIN NÚMERO, CONJUNTO HABITACIONAL URBANO LOS HÉROES CHALCO, SAN GREGORIO CUAUTZINGO, CÓDIGO POSTAL 56644, CHALCO, ESTADO DE MÉXICO",
+        "referencia": "CASI ESQUINA CON CALLE ENCINO",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.84601199999999,
+          19.261176
+        ]
+      },
+      "properties": {
+        "id": "d558f979-d89a-5dc9-be28-b4277b280c53",
+        "seccion": 6815,
+        "ubicacion": "ESCUELA PRIMARIA PROFESORA MARÍA PETRA ARREOLA ECHEVERRÍA · BOULEVARD LOS HÉROES CHALCO, LOTE 3, CONJUNTO HABITACIONAL URBANO LOS HÉROES CHALCO, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56640, CHALCO, ESTADO DE MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA PROFESORA MARÍA PETRA ARREOLA ECHEVERRÍA · BOULEVARD LOS HÉROES CHALCO, LOTE 3, CONJUNTO HABITACIONAL URBANO LOS HÉROES CHALCO, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56640, CHALCO, ESTADO DE MÉXICO",
+        "referencia": "ENTRE CALLE POZO CAJONES Y AVENIDA TLAPALA",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.834862,
+          19.262102
+        ]
+      },
+      "properties": {
+        "id": "4549454b-ada7-5d50-9cd0-4a8396d5bd33",
+        "seccion": 6816,
+        "ubicacion": "ESCUELA PRIMARIA LAURA MÉNDEZ DE CUENCA · CALLE SAN MARCOS HUIXTOCO, SIN NÚMERO, CONJUNTO HABITACIONAL URBANO LOS HÉROES CHALCO, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56640, CHALCO, ESTADO DE MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA LAURA MÉNDEZ DE CUENCA · CALLE SAN MARCOS HUIXTOCO, SIN NÚMERO, CONJUNTO HABITACIONAL URBANO LOS HÉROES CHALCO, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56640, CHALCO, ESTADO DE MÉXICO",
+        "referencia": "ESQUINA CON BOULEVARD LOS HÉROES CHALCO",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.856752,
+          19.259612
+        ]
+      },
+      "properties": {
+        "id": "a8107f86-9449-50d3-ac0b-d89799f36868",
+        "seccion": 6817,
+        "ubicacion": "DOMICILIO PARTICULAR · CALLE MIGUEL HIDALGO, SIN NÚMERO, SAN GREGORIO CUAUTZINGO, CÓDIGO POSTAL 56640, CHALCO, MÉXICO",
+        "domicilio": "DOMICILIO PARTICULAR · CALLE MIGUEL HIDALGO, SIN NÚMERO, SAN GREGORIO CUAUTZINGO, CÓDIGO POSTAL 56640, CHALCO, MÉXICO",
+        "referencia": "ENTRE CALLE MANUEL LERDO DE TEJADA Y CALLE VENUSTIANO CARRANZA",
+        "tipo_domicilio": "PARTICULAR",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.841276,
+          19.260397
+        ]
+      },
+      "properties": {
+        "id": "e8b8fb3b-2491-5785-b215-b1a8b2e78157",
+        "seccion": 6818,
+        "ubicacion": "ESCUELA PRIMARIA JOSÉ EMILIO PACHECO · CALLE CERRO EL COLETO, SIN NÚMERO, CONJUNTO HABITACIONAL URBANO LOS HÉROES CHALCO, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56640, CHALCO, ESTADO DE MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA JOSÉ EMILIO PACHECO · CALLE CERRO EL COLETO, SIN NÚMERO, CONJUNTO HABITACIONAL URBANO LOS HÉROES CHALCO, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56640, CHALCO, ESTADO DE MÉXICO",
+        "referencia": "ENTRE CALLE CERRO DE TLAPIPI Y CALLE RÍO AMECA",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.83518500000001,
+          19.25932
+        ]
+      },
+      "properties": {
+        "id": "cbb3a9f0-cf0f-52db-9074-70787f63cfce",
+        "seccion": 6819,
+        "ubicacion": "ESCUELA PRIMARIA DIEGO RIVERA · CALLE FELICIANO PÉREZ CÁRDENAS, SIN NÚMERO, CONJUNTO HABITACIONAL URBANO LOS HÉROES CHALCO, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56640, CHALCO, ESTADO DE MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA DIEGO RIVERA · CALLE FELICIANO PÉREZ CÁRDENAS, SIN NÚMERO, CONJUNTO HABITACIONAL URBANO LOS HÉROES CHALCO, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56640, CHALCO, ESTADO DE MÉXICO",
+        "referencia": "ESQUINA CON CALLE ANTONIO REPISO",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.838935,
+          19.253592
+        ]
+      },
+      "properties": {
+        "id": "d0d11211-fd3f-58c1-86ea-a859b55e4338",
+        "seccion": 6820,
+        "ubicacion": "ESCUELA SECUNDARIA GENERAL LEONA VICARIO · CALLE MIRAFLORES, SIN NÚMERO, CONJUNTO HABITACIONAL URBANO LOS HÉROES CHALCO, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56640, CHALCO, ESTADO DE MÉXICO",
+        "domicilio": "ESCUELA SECUNDARIA GENERAL LEONA VICARIO · CALLE MIRAFLORES, SIN NÚMERO, CONJUNTO HABITACIONAL URBANO LOS HÉROES CHALCO, SAN MARTÍN CUAUTLALPAN, CÓDIGO POSTAL 56640, CHALCO, ESTADO DE MÉXICO",
+        "referencia": "ENTRE CALLE HACIENDA AHUEHUETE Y CALLE HACIENDA LA COMPAÑÍA",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90031499999999,
+          19.254283
+        ]
+      },
+      "properties": {
+        "id": "dec9b8ae-2bc9-5ba3-a2c5-dc446f32c548",
+        "seccion": 6984,
+        "ubicacion": "ESCUELA PRIMARIA SOR JUANA INÉS DE LA CRUZ · CALLE ALZATE, SIN NÚMERO, BARRIO LA CONCHITA, CHALCO DE DÍAZ COVARRUBIAS, CHALCO, MÉXICO, CÓDIGO POSTAL 56600",
+        "domicilio": "ESCUELA PRIMARIA SOR JUANA INÉS DE LA CRUZ · CALLE ALZATE, SIN NÚMERO, BARRIO LA CONCHITA, CHALCO DE DÍAZ COVARRUBIAS, CHALCO, MÉXICO, CÓDIGO POSTAL 56600",
+        "referencia": "CASI ESQUINA CALLE SANTA CRUZ",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.898443,
+          19.250167
+        ]
+      },
+      "properties": {
+        "id": "5ebed966-b517-5273-b6a3-13a75c847f2e",
+        "seccion": 6985,
+        "ubicacion": "OFICINA DE DESARROLLO SOCIAL · CALLE PORTAL DEL CIELO, SIN NÚMERO, FRACCIONAMIENTO PORTAL CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL 56600",
+        "domicilio": "OFICINA DE DESARROLLO SOCIAL · CALLE PORTAL DEL CIELO, SIN NÚMERO, FRACCIONAMIENTO PORTAL CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL 56600",
+        "referencia": "CASI ESQUINA CALLE CEIBA",
+        "tipo_domicilio": "OFICINA PÚBLICA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90074600000001,
+          19.248122
+        ]
+      },
+      "properties": {
+        "id": "9bcf94e4-65bb-5725-b20e-fe0d1494fbbf",
+        "seccion": 6986,
+        "ubicacion": "ESCUELA PRIMARIA CARLOS CHÁVEZ · CALLE JOSÉ MA. MORELOS, SIN NÚMERO, FRACCIONAMIENTO PORTAL CHALCO, CHALCO DE DÍAZ COVARRUBIAS, ESTADO DE MÉXICO, CÓDIGO POSTAL 56600",
+        "domicilio": "ESCUELA PRIMARIA CARLOS CHÁVEZ · CALLE JOSÉ MA. MORELOS, SIN NÚMERO, FRACCIONAMIENTO PORTAL CHALCO, CHALCO DE DÍAZ COVARRUBIAS, ESTADO DE MÉXICO, CÓDIGO POSTAL 56600",
+        "referencia": "CASI ESQUINA CALLE PORTAL DEL AGUA",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.904922,
+          19.246744
+        ]
+      },
+      "properties": {
+        "id": "fbb74afd-016c-5265-98bc-7728c986d5cc",
+        "seccion": 6987,
+        "ubicacion": "ESCUELA PRIMARIA JOSÉ MUÑOZ GOTA · CALLE PORTAL DEL SOL, SIN NÚMERO, FRACCIONAMIENTO PORTAL CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CHALCO, ESTADO DE MÉXICO, CÓDGO POSTAL 56600",
+        "domicilio": "ESCUELA PRIMARIA JOSÉ MUÑOZ GOTA · CALLE PORTAL DEL SOL, SIN NÚMERO, FRACCIONAMIENTO PORTAL CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CHALCO, ESTADO DE MÉXICO, CÓDGO POSTAL 56600",
+        "referencia": "ESQUINA CARRETERA CHALCO MIXQUIC",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90658900000001,
+          19.244278
+        ]
+      },
+      "properties": {
+        "id": "e39e6830-a80c-5160-8343-6d5628f5b1b3",
+        "seccion": 6988,
+        "ubicacion": "ESCUELA SECUNDARIA TÉCNICA Y BACHILLERATO TECNOLÓGICO VILLA DE LOS NIÑOS · CARRETERA CHALCO MIXQUIC, MANZANA 38, FRACCIONAMIENTO VILLAS CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL 56600",
+        "domicilio": "ESCUELA SECUNDARIA TÉCNICA Y BACHILLERATO TECNOLÓGICO VILLA DE LOS NIÑOS · CARRETERA CHALCO MIXQUIC, MANZANA 38, FRACCIONAMIENTO VILLAS CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL 56600",
+        "referencia": "ENTRE CALLE PORTAL DEL SOL Y CALLE SIN NOMBRE",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.901856,
+          19.244617
+        ]
+      },
+      "properties": {
+        "id": "d9fe68ab-c202-5f1c-bf3b-819bc6d6dcb7",
+        "seccion": 6989,
+        "ubicacion": "ESCUELA SECUNDARIA OFICIAL NÚMERO 856 DR PABLO GONZÁLEZ CASANOVA · CALLE PORTAL DEL SOL, SIN NÚMERO, FRACCIONAMIENTO PORTAL DE CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL 56600",
+        "domicilio": "ESCUELA SECUNDARIA OFICIAL NÚMERO 856 DR PABLO GONZÁLEZ CASANOVA · CALLE PORTAL DEL SOL, SIN NÚMERO, FRACCIONAMIENTO PORTAL DE CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL 56600",
+        "referencia": "ESQUINA CERRADA LOTE 14",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.89392,
+          19.240991
+        ]
+      },
+      "properties": {
+        "id": "b242fe48-0db3-5921-8fe8-cf82c3e86197",
+        "seccion": 6990,
+        "ubicacion": "ESCUELA PRIMARIA RICARDO FLORES MAGÓN · CALLE PASEO DE LA COMPASIÓN, SIN NÚMERO, FRACCIONAMIENTO PASEOS CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CHALCO, ESTADO DE MÉXICO",
+        "domicilio": "ESCUELA PRIMARIA RICARDO FLORES MAGÓN · CALLE PASEO DE LA COMPASIÓN, SIN NÚMERO, FRACCIONAMIENTO PASEOS CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CHALCO, ESTADO DE MÉXICO",
+        "referencia": "ENTRE AVENIDA DE LA ESPERANZA Y AVENIDA DE LA CARIDAD",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.89596300000001,
+          19.240646
+        ]
+      },
+      "properties": {
+        "id": "07254aca-9e05-5736-a335-9797afd462f4",
+        "seccion": 6991,
+        "ubicacion": "JARDÍN DE NIÑOS HANS CHRISTIAN ANDERSEN · CALLE PASEO DE LA RECONCILIACIÓN, SIN NÚMERO, FRACCIONAMIENTO PASEOS CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL, 56600",
+        "domicilio": "JARDÍN DE NIÑOS HANS CHRISTIAN ANDERSEN · CALLE PASEO DE LA RECONCILIACIÓN, SIN NÚMERO, FRACCIONAMIENTO PASEOS CHALCO, CHALCO DE DÍAZ COVARRUBIAS, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL, 56600",
+        "referencia": "ENTRE AVENIDA DE LA FE SUR Y AVENIDA DE LA FE Y AVENIDA DE LA ESPERANZA",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.854675,
+          19.282186
+        ]
+      },
+      "properties": {
+        "id": "42b0a15d-4106-5d24-b605-7a3e9a8c8f19",
+        "seccion": 6992,
+        "ubicacion": "ESCUELA PRIMARIA RICARDO FLORES MAGÓN · CALLE LAGUNAS DE MONTEBELLO, SIN NÚMERO, FRACCIONAMIENTO LOS HÉROES CHALCO III, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL 56644",
+        "domicilio": "ESCUELA PRIMARIA RICARDO FLORES MAGÓN · CALLE LAGUNAS DE MONTEBELLO, SIN NÚMERO, FRACCIONAMIENTO LOS HÉROES CHALCO III, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL 56644",
+        "referencia": "ESQUINA CALLE LAGO DE CHALCO",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.84948399999999,
+          19.277932
+        ]
+      },
+      "properties": {
+        "id": "3c65ddb6-2f14-54bc-85ba-f979f2511718",
+        "seccion": 6993,
+        "ubicacion": "ESCUELA PRIMARIA HÉROES DE LA LIBERTAD · CALLE LAGO DE TEXCOCO, SIN NÚMERO, FRACCIONAMIENTO LOS HÉROES CHALCO III, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL 56644",
+        "domicilio": "ESCUELA PRIMARIA HÉROES DE LA LIBERTAD · CALLE LAGO DE TEXCOCO, SIN NÚMERO, FRACCIONAMIENTO LOS HÉROES CHALCO III, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL 56644",
+        "referencia": "ESQUINA CALLE LAGO DE CHALCO",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.85411900000001,
+          19.273921
+        ]
+      },
+      "properties": {
+        "id": "990feaf0-2661-5f80-8047-417cef44efca",
+        "seccion": 6994,
+        "ubicacion": "ESCUELA PRIMARIA NIÑOS HÉROES · CIRCUITO PLAZA MAYOR, SIN NÚMERO, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL 56644",
+        "domicilio": "ESCUELA PRIMARIA NIÑOS HÉROES · CIRCUITO PLAZA MAYOR, SIN NÚMERO, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL 56644",
+        "referencia": "",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.847955,
+          19.275349
+        ]
+      },
+      "properties": {
+        "id": "903cb087-63b7-5b76-b820-caeccea1d890",
+        "seccion": 6995,
+        "ubicacion": "ESCUELA BACHILLERATO TECNOLÓGICO NÚMERO 6, CALLE DE LA CANDELARIA · SIN NÚMERO, FRACCIONAMIENTO PUEBLO NUEVO, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO",
+        "domicilio": "ESCUELA BACHILLERATO TECNOLÓGICO NÚMERO 6, CALLE DE LA CANDELARIA · SIN NÚMERO, FRACCIONAMIENTO PUEBLO NUEVO, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO",
+        "referencia": "ESQUINA CALLE DE LA CARRETA",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.83348300000002,
+          19.27326
+        ]
+      },
+      "properties": {
+        "id": "d45d88ee-dd59-5644-abce-9b557c39a0b4",
+        "seccion": 6996,
+        "ubicacion": "DELEGACIÓN MUNICIPAL · CALLE REVOLUCIÓN, SIN NUMERO, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL 56644",
+        "domicilio": "DELEGACIÓN MUNICIPAL · CALLE REVOLUCIÓN, SIN NUMERO, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL 56644",
+        "referencia": "ESQUINA CALLE IGNACIO ZARAGOZA",
+        "tipo_domicilio": "OFICINA PÚBLICA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.852064,
+          19.26883
+        ]
+      },
+      "properties": {
+        "id": "00a80c49-e27e-50a2-9bb2-0c600a8fc930",
+        "seccion": 6997,
+        "ubicacion": "PLAZA MAYOR · CALLE PLAZA MAYOR, SIN NÚMERO, FRACCIONAMIENTO PUEBLO NUEVO, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL, 56644",
+        "domicilio": "PLAZA MAYOR · CALLE PLAZA MAYOR, SIN NÚMERO, FRACCIONAMIENTO PUEBLO NUEVO, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO, CÓDIGO POSTAL, 56644",
+        "referencia": "ENTRE CARRETERA A SAN MARTÍN Y CALLE DEL ROSARIO",
+        "tipo_domicilio": "LUGAR PÚBLICO",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.83736700000001,
+          19.266837
+        ]
+      },
+      "properties": {
+        "id": "dcf466af-2819-508f-a9cc-01cd6b7f0bf3",
+        "seccion": 6998,
+        "ubicacion": "CANCHA DE BASQUETBOL · CALLE DURANGO, SIN NÚMERO, FRACCIONAMIENTO VILLAS DE SAN MARTÍN, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO, CODIGO POSTAL 56644",
+        "domicilio": "CANCHA DE BASQUETBOL · CALLE DURANGO, SIN NÚMERO, FRACCIONAMIENTO VILLAS DE SAN MARTÍN, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO, CODIGO POSTAL 56644",
+        "referencia": "ESQUINA CALLE ZACATECAS",
+        "tipo_domicilio": "LUGAR PÚBLICO",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.83620000000002,
+          19.268749
+        ]
+      },
+      "properties": {
+        "id": "7c2c75ed-0a7b-5d03-9ee8-be3e21daa653",
+        "seccion": 6999,
+        "ubicacion": "JARDÍN DE NIÑOS ESTEFANIA CASTAÑEDA · CALLE SONORA, SIN NÚMERO,FRACCIONAMIENTO VILLAS DE SAN MARTÍN, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO, CODIGO POSTAL 56644",
+        "domicilio": "JARDÍN DE NIÑOS ESTEFANIA CASTAÑEDA · CALLE SONORA, SIN NÚMERO,FRACCIONAMIENTO VILLAS DE SAN MARTÍN, SAN MARTÍN CUAUTLALPAN, CHALCO, ESTADO DE MÉXICO, CODIGO POSTAL 56644",
+        "referencia": "ESQUINA CALLE SINALOA",
+        "tipo_domicilio": "ESCUELA",
+        "total_casillas": 1,
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90125711777992,
+          19.2871913730036
+        ]
+      },
+      "properties": {
+        "id": "f7aa9443-42f8-53ff-b78f-d46c8d73bf1b",
+        "seccion": 7203,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.89840465503406,
+          19.2890807268726
+        ]
+      },
+      "properties": {
+        "id": "5c0a43e3-42ec-5932-824b-aa78e4d02e4b",
+        "seccion": 7202,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.89674143930384,
+          19.28558221606313
+        ]
+      },
+      "properties": {
+        "id": "d779cba8-95c7-5d27-9e3f-9b98f42b03c9",
+        "seccion": 7205,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90964195880777,
+          19.28702209620378
+        ]
+      },
+      "properties": {
+        "id": "8ba09002-a52a-5235-8270-85443a6cd404",
+        "seccion": 7204,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90363956159419,
+          19.27800855633686
+        ]
+      },
+      "properties": {
+        "id": "92d43d97-0233-5ffb-8fcf-04c3e4603b56",
+        "seccion": 7206,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.89721519121079,
+          19.27816903546411
+        ]
+      },
+      "properties": {
+        "id": "a7da5aea-fc0c-50ab-a725-8f564cfe706d",
+        "seccion": 7209,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90908650856665,
+          19.27706937553225
+        ]
+      },
+      "properties": {
+        "id": "9d60c8c8-3954-5883-a596-ba75604b4e8e",
+        "seccion": 7212,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.84343290212796,
+          19.25085167651028
+        ]
+      },
+      "properties": {
+        "id": "b34b63cd-5a31-549a-b272-dd5e77d99ef4",
+        "seccion": 7217,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.84424638817059,
+          19.24697527416059
+        ]
+      },
+      "properties": {
+        "id": "609270d5-4cb2-5028-8280-b362ba3b0201",
+        "seccion": 7218,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.84772620395701,
+          19.24010756589256
+        ]
+      },
+      "properties": {
+        "id": "2b0653d3-0695-51a3-b026-df971bf02135",
+        "seccion": 7221,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.8461765928104,
+          19.23731569340623
+        ]
+      },
+      "properties": {
+        "id": "a913dc16-d4f1-58ec-b36c-a88624cce4c0",
+        "seccion": 7222,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90451190760018,
+          19.27570640840301
+        ]
+      },
+      "properties": {
+        "id": "100200be-3495-525a-a7dd-32efd408e99f",
+        "seccion": 7210,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90413980256584,
+          19.27824129214007
+        ]
+      },
+      "properties": {
+        "id": "a43e7bb1-0e11-5e05-b642-544fbf7e30a1",
+        "seccion": 7207,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.91120287606202,
+          19.280140149684
+        ]
+      },
+      "properties": {
+        "id": "57da342f-a719-5440-bf3c-bd67d75a3a34",
+        "seccion": 7211,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.91101143844222,
+          19.27554719673692
+        ]
+      },
+      "properties": {
+        "id": "a3e95da6-38c4-524b-bd5b-9002a7f2d18b",
+        "seccion": 7213,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.9105566426122,
+          19.2749485095917
+        ]
+      },
+      "properties": {
+        "id": "30366771-ece1-52d7-9964-298268717b1a",
+        "seccion": 7214,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.91195252571585,
+          19.27222309035379
+        ]
+      },
+      "properties": {
+        "id": "efb75832-80bb-59d2-90d7-857936d6892b",
+        "seccion": 7215,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90468499969599,
+          19.28864500219072
+        ]
+      },
+      "properties": {
+        "id": "9ecc860f-fca1-536e-83a5-a5cf9bcce21e",
+        "seccion": 7201,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.84047414032479,
+          19.23892808452955
+        ]
+      },
+      "properties": {
+        "id": "05200d01-7408-5208-9894-695c522f067a",
+        "seccion": 7220,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.85837240108924,
+          19.25748027658418
+        ]
+      },
+      "properties": {
+        "id": "f5b09a3e-527d-5a85-beb4-02b79f32c72f",
+        "seccion": 7437,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.85011406566788,
+          19.24529654792916
+        ]
+      },
+      "properties": {
+        "id": "01c3319d-c5b0-5456-a16b-8c82ff2420c7",
+        "seccion": 7216,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90576002728224,
+          19.25730114303278
+        ]
+      },
+      "properties": {
+        "id": "6321103f-a6ce-5f1a-9713-4f0c7103270e",
+        "seccion": 7431,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.89684898529589,
+          19.28216038053609
+        ]
+      },
+      "properties": {
+        "id": "d95751c8-fbb4-5513-b69e-375cc80c6490",
+        "seccion": 7429,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "CASILLAS"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90808482789382,
+          19.24789433800133
+        ]
+      },
+      "properties": {
+        "id": "55c34662-7fe6-52b9-a3b6-094fd9cd0e20",
+        "seccion": 7434,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "Mis lugares"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -98.90894643796776,
+          19.24769848342256
+        ]
+      },
+      "properties": {
+        "id": "774558bf-80dc-5cdc-96e4-3255a9080b3c",
+        "seccion": 7432,
+        "ubicacion": "",
+        "domicilio": "",
+        "referencia": "",
+        "tipo_domicilio": "",
+        "total_casillas": "",
+        "tipo_casilla": "",
+        "nombre": "",
+        "carpeta_origen": "Mis lugares"
+      }
+    }
+  ]
+}
