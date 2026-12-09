@@ -5,6 +5,9 @@ header{padding:12px 20px;gap:16px}header h1{font-size:21px;margin:0}header p{fon
 #sessionMenu{margin-left:auto;position:relative;align-self:flex-start}#sessionMenu summary{cursor:pointer;padding:10px;border:1px solid #828A91;border-radius:5px}#sessionMenu button{position:absolute;right:0;top:100%;z-index:2000;white-space:nowrap}#dayLegend{display:grid;grid-template-columns:repeat(2,1fr);gap:5px;font-size:13px}.daychip{display:inline-block;width:15px;height:15px;border:1px solid #454248;vertical-align:middle;margin-right:5px}#mapCapture{width:100%}.route-marker{pointer-events:none}</style></head><body><header><a id="brand" href="https://www.ine.mx/" hidden><img src="assets/logo-ine.svg" alt="Instituto Nacional Electoral" onerror="this.parentElement.hidden=true"></a><div><h1>Sistema de Consulta Territorial</h1><p>33 Junta Distrital Ejecutiva · Chalco, Estado de México</p><p>Distrito Electoral Federal 33</p></div><details id="sessionMenu" hidden><summary id="mode">Sesión</summary><button id="logout" type="button">Cerrar sesión</button></details></header><div class="notice">Prototipo de consulta cartográfica · No constituye un portal oficial del INE.</div><section id="access" class="access"><h2>Seleccione su modalidad de acceso</h2><button id="visitor">Ingresar como visitante</button><button id="admin">Ingresar como administrador</button><form id="login" hidden><label for="password">Contraseña de administrador</label><input id="password" type="password" required autocomplete="current-password"><button>Ingresar</button><p id="loginStatus" role="status"></p></form><p>Prototipo: control local, no autenticación segura.</p></section><main id="workspace" hidden><form class="toolbar" id="searchForm"><label for="sectionSearch">Número de sección</label><input id="sectionSearch" type="number" min="1" step="1" placeholder="Buscar sección" required><button id="searchBtn" disabled>Buscar sección</button><button type="button" id="reset">Vista general</button><label for="sectionList">Listado</label><select id="sectionList" disabled><option value="">Seleccione una sección</option></select></form><div class="content"><aside><div class="panel-nav"><label for="toolSelect">Herramienta de trabajo</label><select id="toolSelect"><option value="consulta">Consulta y asignaciones</option><option value="recorridos">Planeación de recorridos</option><option value="casillas">Ubicación exacta de casillas</option><option value="areZore">ARES Y ZORES</option><option value="respaldo">Respaldos y publicación</option></select></div><div class="panel-scroll" tabindex="0" aria-label="Panel de herramientas"><section id="consultPanel"><h2>Información territorial</h2><p><strong>Entidad:</strong> Estado de México (15)</p><p><strong>Distrito federal:</strong> 33</p><p><strong>Secciones:</strong> <span id="count">Cargando…</span></p><div class="info" id="details" role="status" aria-live="polite">Cargando cartografía…</div><form id="assignment" class="assignment" hidden><h3>Asignación operativa</h3><label for="are">ARE</label><input id="are" maxlength="40" placeholder="Ej. 01"><label for="supervisor">Supervisor electoral (SE)</label><input id="supervisor" maxlength="80" placeholder="Clave o nombre"><button>Guardar asignación</button><p id="saveStatus" role="status"></p></form><p id="localNote" hidden>Los cambios locales no se publican automáticamente.</p><p>Seleccione una sección en el mapa o utilice el buscador. Los números aparecen al acercar el mapa.</p></section><section id="routePanel" class="route-panel" hidden><h2>Planeación de recorridos</h2><label><input type="checkbox" id="routeShowPins" style="width:auto"> Mostrar ubicaciones de casillas en el mapa</label><label for="daySelect">Día del recorrido</label><select id="daySelect"></select><p id="daySummary"></p><div id="dayLegend"></div><p id="missingRoute"></p><details class="panel-actions" id="googleRoutes"><summary>Iniciar recorrido en Google Maps</summary><label for="googleDay">Día para navegar</label><select id="googleDay"></select><p><small>Tramos de hasta 5 puntos, compatibles con navegadores móviles. El último punto de cada tramo es el primero del siguiente.</small></p><div id="googleLinks"></div></details><details class="panel-actions"><summary>Exportación y opciones del recorrido</summary><button id="mapCapture" type="button">Descargar imagen del mapa (PNG)</button><button id="consolidatedExcel" type="button">Descargar Excel consolidado</button><button id="allExcel" type="button">Descargar Excel de los 8 días</button><button id="restoreDays" type="button">Restaurar programación original</button><button id="routeExcel" type="button">Descargar Excel del día</button><button id="routeClear" type="button">Limpiar recorrido</button></details><button id="routeToggle" type="button" aria-pressed="false">Iniciar selección</button><p id="routeHelp">Activa la selección y pulsa las secciones en orden de visita.</p><button id="routeAdd" type="button">Agregar sección consultada</button><p><strong id="routeCount">0 secciones</strong></p><ol id="routeList"></ol><p id="routeStatus" role="status"></p><small>La línea une las coordenadas exactas registradas de las casillas en orden de visita; no representa rutas por calles. Datos descriptivos: álbum PEEPJF 2024-2025, ubicación propuesta.</small></section><section id="pinPanel" class="route-panel" hidden><h2>Ubicación exacta de casillas</h2><label for="pinAction">Acción</label><select id="pinAction"><option value="consult">Consultar punto</option><option value="add">Colocar punto</option><option value="edit">Editar ubicación y datos</option><option value="delete">Eliminar punto</option></select><p id="pinHelp">Selecciona un punto del mapa o del listado.</p><form id="pinForm" class="assignment" hidden><label>Método de ubicación<select id="pinMethod"><option value="map">Seleccionar en el mapa</option><option value="coords">Pegar coordenadas de Google Maps</option></select></label><div id="pinCoordinateBox" hidden><label>Latitud, longitud<input id="pinCoordinateInput" placeholder="19.261000, -98.897000" autocomplete="off"></label><button type="button" id="pinApplyCoordinates">Ubicar coordenadas</button><p id="pinCoordinateStatus" role="status"></p></div><label>Selección de sección<select id="pinSectionMode"><option value="auto">Automática (según mapa)</option><option value="manual">Escribir sección</option></select></label><label>Sección<input id="pinSection" type="number" min="1" step="1" required readonly></label><p id="pinValidation" role="status"></p><label>Ubicación<label for="pinLocation">Ubicación (nombre del lugar)</label><input id="pinLocation" type="text"><input id="pinAddress" required maxlength="1000"></label><label>Referencia<input id="pinReference" maxlength="500"></label><label>Tipo de domicilio<input id="pinHomeType" maxlength="150" placeholder="Ej. Escuela"></label><label>Total de casillas<input id="pinTotal" type="number" min="1" step="1"></label><label>Tipo de casilla<input id="pinType" maxlength="200" placeholder="Ej. B1, C1, C2"></label><p id="pinCoords"></p><button id="pinToggle" type="button">Cambiar ubicación en el mapa</button><button>Guardar punto</button><button type="button" id="pinCancel">Cancelar</button></form><p id="pinStatus" role="status"></p><div class="info"><strong id="pinProgress">Avance de captura</strong><progress id="pinProgressBar" max="120" value="0" style="width:100%"></progress><small id="pinProgressNote">Secciones con al menos un punto; no implica captura completa.</small></div><div class="info"><strong id="pinInfoProgress">Avance de información</strong><progress id="pinInfoBar" max="120" value="0" style="width:100%;accent-color:#66866B"></progress><small id="pinInfoNote"></small><strong id="pinMissingProgress" style="display:block;margin-top:8px"></strong><progress id="pinMissingBar" max="120" value="0" style="width:100%;accent-color:#B77B4D"></progress><details><summary>Ver secciones con punto e información faltante</summary><p id="pinMissingList"></p></details><details><summary>Ver secciones con información registrada</summary><p id="pinCompleteList"></p></details></div><div id="pinFilterBox"><label for="pinFilter">Sección electoral</label><select id="pinFilter"><option value="">Selecciona una sección</option></select><p id="pinFilterNote" role="status"></p></div><ol id="pinList"></ol><details class="panel-actions"><summary>Importar y exportar ubicaciones</summary><button id="pinExcel">Exportar todas las ubicaciones (Excel)</button><button id="pinExport">Exportar ubicaciones (GeoJSON)</button> <button id="pinImport">Unir archivos Excel o GeoJSON</button><input id="pinFiles" type="file" accept=".xlsx,.geojson,.json" multiple hidden><p>Publica el archivo consolidado como casillas.geojson junto a index.html.</p></details></section><section id="areZorePanel" class="route-panel" hidden>
 <h2>ARES Y ZORES</h2>
 <p id="areZoreStatus" role="status">Cargando proyección…</p>
+<label for="projectionReviewZone">Consultar ZORE</label>
+<select id="projectionReviewZone" disabled><option value="">Todas las ZORE</option></select>
+<div id="projectionZoneSummary" aria-live="polite"></div>
 <label><input id="projectionEdit" type="checkbox" style="width:auto" disabled> Editar asignaciones</label>
 <div id="projectionAreaEditor" hidden>
 <label for="projectionArea">ARE que cambia de ZORE</label>
@@ -96,6 +99,73 @@ function projectionOptions(select, values, selectedValue) {
   if (values.includes(selectedValue)) select.value = selectedValue;
 }
 
+function projectionStyle({properties}) {
+  const zone = $('projectionReviewZone').value;
+  const highlight = !zone || zone === properties.zore;
+  return {stroke: false, fillColor: properties.color, fillOpacity: highlight ? (zone ? 0.75 : 0.48) : 0.10};
+}
+
+function renderZoneSummary(zoom = false) {
+  const container = $('projectionZoneSummary');
+  const zone = $('projectionReviewZone').value;
+  container.replaceChildren();
+  if (!projectionLayer) return;
+  projectionLayer.setStyle(projectionStyle);
+  if (!zone) return;
+
+  const areas = new Map();
+  for (const [area, assignedZone] of projectionAreaZones) {
+    if (zone === assignedZone) areas.set(area, new Map());
+  }
+  for (const [section, cases] of projectionAssignments) {
+    for (const [code, area] of cases) {
+      const sections = areas.get(area);
+      if (!sections) continue;
+      if (!sections.has(section)) sections.set(section, []);
+      sections.get(section).push(code);
+    }
+  }
+
+  const heading = document.createElement('h3');
+  const swatch = document.createElement('span');
+  swatch.className = 'swatch';
+  swatch.style.backgroundColor = projectionColors.get(zone);
+  swatch.setAttribute('aria-hidden', 'true');
+  heading.append(swatch, zone);
+  const summary = document.createElement('p');
+  const total = [...areas.values()].reduce((count, sections) =>
+    count + [...sections.values()].reduce((subtotal, codes) => subtotal + codes.length, 0), 0);
+  summary.textContent = areas.size + ' ARE · ' + total + ' casillas';
+  const list = document.createElement('ul');
+  for (const [area, sections] of [...areas].sort(([a], [b]) => a.localeCompare(b))) {
+    const entry = document.createElement('li');
+    const label = document.createElement('strong');
+    const count = [...sections.values()].reduce((sum, codes) => sum + codes.length, 0);
+    const sectionNumbers = [...sections.keys()].sort((a, b) => a - b);
+    const sectionsText = (sectionNumbers.length === 1 ? 'Sección ' : 'Secciones ') + sectionNumbers.join(', ');
+    label.textContent = area + ' · ' + (sectionNumbers.length ? sectionsText : 'Sin secciones')
+      + ' · ' + count + (count === 1 ? ' casilla' : ' casillas');
+    const sectionList = document.createElement('ul');
+    for (const [section, codes] of [...sections].sort(([a], [b]) => a - b)) {
+      const row = document.createElement('li');
+      row.textContent = 'Sección ' + section + ' · ' + codes.join(', ');
+      sectionList.append(row);
+    }
+    entry.append(label, sectionList);
+    list.append(entry);
+  }
+  container.append(heading, summary, list);
+  if (zoom) {
+    const bounds = L.latLngBounds();
+    projectionLayer.eachLayer(layer => {
+      if (layer.feature.properties.zore === zone) bounds.extend(layer.getBounds());
+    });
+    if (bounds.isValid()) map.fitBounds(bounds, {padding: [25, 25], maxZoom: 16});
+  }
+}
+
+$('projectionReviewZone').onchange = () => renderZoneSummary(true);
+
 function updateProjection() {
   const sectionZones = new Map(), areasPerZone = new Map(), sectionsPerZone = new Map(), casesPerZone = new Map();
   const casesPerArea = new Map();
@@ -140,7 +210,7 @@ function updateProjection() {
     const count = areasPerZone.get(zone) || 0;
     if (count < 5 || count > 7) issues.push(zone + ' tiene ' + count + ' ARE (rango de 5 a 7)');
   }
-  projectionLayer.setStyle(({properties}) => ({fillColor: properties.color}));
+  renderZoneSummary();
   $('projectionValidation').textContent = issues.length
     ? 'Corrige para exportar. ' + issues.join('. ') + '.'
     : 'Asignaciones válidas para exportar.';
@@ -222,7 +292,7 @@ function showProjectedAssignments(sectionNumber) {
   const entries = document.createElement('ul');
   for (const area of assignment.ares) {
     const item = document.createElement('li');
-    item.textContent = area.are + ' · Casillas ' + area.casillas.join(', ');
+    item.textContent = area.are + ' · Sección ' + sectionNumber + ' · Casillas ' + area.casillas.join(', ');
     entries.append(item);
   }
   target.append(heading, zone, entries);
@@ -238,11 +308,7 @@ fetch('./are_zore.geojson').then(response => {
   projectionLayer = L.geoJSON(data, {
     pane: 'zoreProjection',
     interactive: false,
-    style: ({properties}) => ({
-      stroke: false,
-      fillColor: properties.color,
-      fillOpacity: 0.48,
-    }),
+    style: projectionStyle,
     onEachFeature: ({properties}) => {
       projectedAssignments.set(properties.seccion, properties);
     },
@@ -261,6 +327,9 @@ fetch('./are_zore.geojson').then(response => {
   projectionOptions($('projectionArea'), [...projectionAreaZones.keys()].sort());
   projectionOptions($('projectionZone'), [...projectionColors.keys()].sort());
   $('projectionArea').onchange();
+  const review = $('projectionReviewZone');
+  for (const zone of [...projectionColors.keys()].sort()) review.add(new Option(zone, zone));
+  review.disabled = false;
   $('projectionEdit').disabled = false;
   updateProjection();
   const zoneCount = new Set(values.map(item => item.zore)).size;
