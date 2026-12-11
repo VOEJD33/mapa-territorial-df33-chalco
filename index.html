@@ -302,10 +302,18 @@ function showProjectedAssignments(sectionNumber) {
 map.createPane('zoreProjection');
 map.getPane('zoreProjection').style.zIndex = '390';
 map.getPane('zoreProjection').style.pointerEvents = 'none';
-fetch('./are_zore.geojson').then(response => {
+fetch('./are_zore.geojson?v=15-zore-1ee406514e', {cache:'no-store'}).then(response => {
   if (!response.ok) throw Error('HTTP ' + response.status);
   return response.json();
 }).then(data => {
+  const features = Array.isArray(data?.features) ? data.features : [];
+  const zones = new Set(features.map(feature => feature.properties.zore));
+  const areas = new Set(features.flatMap(feature => feature.properties.ares.map(area => area.are)));
+  if (zones.size !== 15 || areas.size !== 103) {
+    $('areZoreStatus').textContent = 'Se esperaba la proyección de 15 ZORE y 103 ARE. El sitio entregó '
+      + zones.size + ' ZORE y ' + areas.size + ' ARE. Publica el are_zore.geojson de esta actualización.';
+    return;
+  }
   projectionLayer = L.geoJSON(data, {
     pane: 'zoreProjection',
     interactive: false,
