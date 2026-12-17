@@ -387,7 +387,7 @@ syncBackupControls();
 const homeItems=[['consulta','🗺️'],['recorridos','🚗'],['casillas','📍'],['areZore','▦'],['historial','◷'],['respaldo','▣']];
 let appEditing=null,appBusy=false;
 function homeTile(name,icon,desc){const b=document.createElement('button');b.type='button';b.className='homeTile';for(const [tag,t] of [['span',icon],['strong',name],['small',desc]]){const el=document.createElement(tag);el.textContent=t;b.append(el)}return b}
-function renderPortalHome(){if(routeEditing||routeBusy||pinSaving||projectionBusy||backupBusy||backupRestoring){alert('Concluye o cancela las operaciones pendientes.');return}cancelPin();$('workspace').hidden=true;$('home').hidden=false;$('homeSession').append($('sessionMenu'));$('sessionMenu').open=false;$('homeTools').replaceChildren();for(const [v,i] of homeItems){const o=[...$('toolSelect').options].find(x=>x.value===v);if(!o||o.hidden||o.disabled)continue;const b=homeTile(o.textContent,i,'Ingresar');b.onclick=()=>navigatePortal(v);$('homeTools').append(b)}$('appAdd').hidden=cloudRole!=='administrador';loadApps()}
+function renderPortalHome(){if(routeEditing||routeBusy||pinSaving||projectionBusy||backupBusy||backupRestoring){alert('Concluye o cancela las operaciones pendientes.');return}cancelPin();stopPersonalGps();$('workspace').hidden=true;$('home').hidden=false;$('homeSession').append($('sessionMenu'));$('sessionMenu').open=false;$('homeTools').replaceChildren();for(const [v,i] of homeItems){const o=[...$('toolSelect').options].find(x=>x.value===v);if(!o||o.hidden||o.disabled)continue;const b=homeTile(o.textContent,i,'Ingresar');b.onclick=()=>navigatePortal(v);$('homeTools').append(b)}$('appAdd').hidden=cloudRole!=='administrador';loadApps()}
 
 const portalPaths={inicio:'inicio',consulta:'consulta-y-asignaciones',recorridos:'planeacion-de-recorridos',casillas:'ubicacion-exacta-de-casillas',areZore:'are-y-zore',historial:'historial-de-cambios',respaldo:'respaldo-y-recuperacion'};
 let portalView='inicio',portalReady=false;
@@ -424,13 +424,49 @@ const idleDialog=document.createElement('dialog');idleDialog.style.cssText='max-
 idleDialog.innerHTML='<h2>Tu sesión está por finalizar</h2><p>Por seguridad, se cerrará por inactividad. Los cambios no guardados podrían perderse.</p><p id="idleCountdown" style="font-size:28px;text-align:center;font-weight:bold"></p><button id="idleContinue" type="button">Continuar sesión</button> <button id="idleExit" type="button">Cerrar sesión</button>';document.body.append(idleDialog);idleDialog.addEventListener('cancel',e=>e.preventDefault());
 function idleRead(){try{const a=JSON.parse(window.localStorage.getItem(idleKey));return a?.id===idleUser&&Number.isFinite(a.time)?a.time:0}catch{return 0}}
 function idleTouch(){window.localStorage.setItem(idleKey,JSON.stringify({id:idleUser,time:Date.now()}))}
-async function endSession(reason){if(ending)return;ending=true;idleUser=null;cloudRole=null;role=null; $('workspace').hidden=true;$('home').hidden=true;if(idleDialog.open)idleDialog.close();try{window.localStorage.removeItem(idleKey);await db.auth.signOut({scope:'local'})}finally{window.localStorage.removeItem(authKey);if(reason)sessionStorage.setItem('jd33-logout-message',reason);portalWrite('inicio',true);location.reload()}}
+async function endSession(reason){if(ending)return;ending=true;stopPersonalGps();idleUser=null;cloudRole=null;role=null; $('workspace').hidden=true;$('home').hidden=true;if(idleDialog.open)idleDialog.close();try{window.localStorage.removeItem(idleKey);await db.auth.signOut({scope:'local'})}finally{window.localStorage.removeItem(authKey);if(reason)sessionStorage.setItem('jd33-logout-message',reason);portalWrite('inicio',true);location.reload()}}
 function idleCheck(){if(!idleUser||ending)return false;const left=idleLimit-(Date.now()-idleRead());if(left<=0){void endSession('Sesión cerrada por 2 horas de inactividad.');return false}if(left<=idleWarning){const sec=Math.ceil(left/1000);$('idleCountdown').textContent=Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0');if(!idleDialog.open)idleDialog.showModal()}else if(idleDialog.open)idleDialog.close();return true}
 for(const event of ['pointerdown','keydown','wheel','touchstart'])document.addEventListener(event,e=>{if(e.isTrusted&&idleCheck()&&!idleDialog.open)idleTouch()},{capture:true,passive:true});
 $('idleContinue').onclick=()=>{if(idleCheck()){idleTouch();idleDialog.close()}};$('idleExit').onclick=()=>endSession();$('logout').onclick=()=>endSession();
 setInterval(idleCheck,1000);document.addEventListener('visibilitychange',idleCheck);window.addEventListener('pageshow',idleCheck);window.addEventListener('storage',e=>{if(idleUser&&(e.key===idleKey||e.key===authKey||e.key===null))idleCheck()});
 db.auth.onAuthStateChange(event=>{if(event==='SIGNED_OUT'&&idleUser&&!ending){setTimeout(()=>endSession(),0)}});
 async function openAuthenticated(user,fresh){idleUser=user.id;if(fresh){idleTouch();portalWrite('inicio',true);}if(!idleCheck())return;const p=await db.from('perfiles').select('nombre,rol,activo').eq('id',user.id).single();if(p.error)throw p.error;if(!p.data.activo||!['administrador','editor','visitante'].includes(p.data.rol))throw Error('Perfil no autorizado');const data=await loadCloud();if(!idleCheck())return;resolveCloud(data);cloudRole=p.data.rol;enter('visitor');$('mode').textContent=cloudRole.toUpperCase()}
+// Ubicación personal: exclusivamente en memoria, sin almacenamiento ni envío a Supabase.
+let gpsWatch=null,gpsGeneration=0,gpsDot=null,gpsAccuracy=null,gpsCenter=false;
+const gpsControl=L.control({position:'bottomright'});
+let gpsButton,gpsStatus;
+gpsControl.onAdd=function(){
+ const box=L.DomUtil.create('div','leaflet-bar');box.style.cssText='background:white;border-radius:6px;max-width:220px';
+ gpsButton=L.DomUtil.create('button','',box);gpsButton.type='button';gpsButton.style.cssText='display:flex;align-items:center;gap:7px;background:white;color:#454248;border:0;padding:10px;cursor:pointer;font:600 13px Arial,sans-serif';
+ gpsButton.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></svg><span>Mi ubicación</span>';
+ gpsButton.setAttribute('aria-pressed','false');gpsButton.title='Activar mi ubicación';
+ gpsStatus=L.DomUtil.create('div','',box);gpsStatus.setAttribute('role','status');gpsStatus.style.cssText='font:12px Arial,sans-serif;color:#454248;padding:0 8px 6px;display:none;overflow-wrap:anywhere';
+ L.DomEvent.disableClickPropagation(box);L.DomEvent.disableScrollPropagation(box);
+ gpsButton.addEventListener('click',()=>{if(gpsWatch!==null)stopPersonalGps();else startPersonalGps()});return box;
+};
+function gpsMessage(message){gpsStatus.textContent=message;gpsStatus.style.display=message?'block':'none'}
+function stopPersonalGps(message=''){
+ ++gpsGeneration;if(gpsWatch!==null){navigator.geolocation.clearWatch(gpsWatch);gpsWatch=null}
+ if(gpsDot){gpsDot.remove();gpsDot=null}if(gpsAccuracy){gpsAccuracy.remove();gpsAccuracy=null}
+ gpsCenter=false;gpsButton.setAttribute('aria-pressed','false');gpsButton.style.color='#454248';gpsButton.querySelector('span').textContent='Mi ubicación';gpsButton.title='Activar mi ubicación';gpsMessage(message);
+}
+function startPersonalGps(){
+ if(!role||ending||$('workspace').hidden)return;
+ if(!window.isSecureContext||!navigator.geolocation){gpsMessage('Ubicación no disponible. Usa HTTPS y un navegador compatible.');return}
+ const generation=++gpsGeneration;gpsCenter=true;gpsButton.setAttribute('aria-pressed','true');gpsButton.style.color='#1769c2';gpsButton.querySelector('span').textContent='Desactivar ubicación';gpsButton.title='Desactivar mi ubicación';gpsMessage('Buscando ubicación…');
+ try{gpsWatch=navigator.geolocation.watchPosition(p=>{
+ if(generation!==gpsGeneration||!role||ending||$('workspace').hidden)return;
+ const {latitude,longitude,accuracy}=p.coords;if(!Number.isFinite(latitude)||!Number.isFinite(longitude)||!Number.isFinite(accuracy)||accuracy<0)return;
+ const ll=L.latLng(latitude,longitude);
+ if(!gpsAccuracy)gpsAccuracy=L.circle(ll,{radius:accuracy,color:'#4285f4',weight:1,fillColor:'#4285f4',fillOpacity:.13,interactive:false,pane:'tooltipPane'}).addTo(map);else gpsAccuracy.setLatLng(ll).setRadius(accuracy);
+ if(!gpsDot)gpsDot=L.circleMarker(ll,{radius:7,color:'#fff',weight:3,fillColor:'#2879e8',fillOpacity:1,interactive:false,pane:'tooltipPane'}).addTo(map);else gpsDot.setLatLng(ll);
+ gpsDot.bringToFront();gpsMessage('Precisión aproximada: ±'+Math.ceil(accuracy)+' m');
+ if(gpsCenter){gpsCenter=false;map.setView(ll,Math.max(map.getZoom(),16))}
+ },e=>{if(generation!==gpsGeneration)return;if(e.code===1){stopPersonalGps('Permiso de ubicación denegado. Revisa los permisos del navegador.')}else{gpsMessage(e.code===3?'No se obtuvo la ubicación a tiempo. Reintentando…':'Ubicación no disponible. Revisa la señal GPS.')}},{enableHighAccuracy:true,maximumAge:5000,timeout:20000});}catch(e){stopPersonalGps('No se pudo activar la ubicación.')}
+}
+gpsControl.addTo(map);
+window.addEventListener('pagehide',()=>stopPersonalGps());
+
 const loginButton=$('login').querySelector('button');
 $('login').onsubmit=async e=>{e.preventDefault();loginButton.disabled=true;$('loginStatus').textContent='Consultando Supabase…';try{const r=await db.auth.signInWithPassword({email:$('email').value,password:$('password').value});if(r.error)throw r.error;await openAuthenticated(r.data.user,true)}catch(err){await endSession(err.message)}finally{loginButton.disabled=false;$('password').value=''}};
 (async()=>{loginButton.disabled=true;try{const msg=sessionStorage.getItem('jd33-logout-message');if(msg){$('loginStatus').textContent=msg;sessionStorage.removeItem('jd33-logout-message')}const {data,error}=await db.auth.getSession();if(error)throw error;if(data.session){$('loginStatus').textContent='Recuperando sesión…';idleUser=data.session.user.id;if(!idleCheck())return;const verified=await db.auth.getUser();if(verified.error)throw verified.error;await openAuthenticated(verified.data.user,false)}}catch(e){await endSession(e.message)}finally{loginButton.disabled=false}})();
